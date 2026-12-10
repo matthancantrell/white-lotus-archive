@@ -7,7 +7,14 @@ import type { Technique } from '@/types';
 // Core Book (Appendix A) technique list — verified against Demiplane Nexus
 // with Source filtered to Core Book.
 export const universal: Technique[] = [
-  { name: 'Attack Weakness', training: ['Universal'], approach: 'attack', rare: false, legendary: false, details: 'Strike an enemy at a weak point where they’ve already been injured.' },
+  { 
+    name: 'Attack Weakness', 
+    training: ['Universal'], 
+    approach: 'attack', 
+    rare: false, 
+    legendary: false, 
+    details: `Strike an enemy at a weak point where they've already been injured. Mark 1-fatigue to target an engaged, **Impaired** enemy in reach. They suffer fatigue equal to however many conditions they already have marked.`
+  },
   { name: 'Bolster or Hinder', training: ['Universal'], approach: 'evade', rare: false, legendary: false, details: 'Aid or impede a nearby character, inflicting an appropriate status.' },
   { name: 'Break', training: ['Universal'], approach: 'evade', rare: false, legendary: false, details: 'Target a foe’s vulnerable equipment; render it useless or broken—possibly inflicting or overcoming a fictionally appropriate status.' },
   { name: 'Charge', training: ['Universal'], approach: 'attack', rare: false, legendary: false, details: 'Advance straight at an enemy to strike them full force. Mark 1-fatigue to close the distance and engage with an enemy you aren’t currently engaged with, inflicting one condition or a 2-fatigue (their choice).' },

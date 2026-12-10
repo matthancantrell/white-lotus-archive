@@ -36,31 +36,71 @@ export const bold: Playbook = {
   iconImage: iconImg,
   backgroundImage: backgroundImg,
   bannerFile: bannerImg,
-  // PLACEHOLDER keys — upload the matching objects to the MEDIA bucket under
-  // `playbooks/` for these to resolve (see resolvePlaybookMedia in ../data).
   bannerImageKey: 'bold.jpg',
   secondaryImageKey: 'bold-secondary.jpg',
-  name: 'The Bold',
-  tagline: 'A charming adventurer who knows they’re greater than others assume, striving to show their worth.',
+  name: `The Bold`,
+  tagline: `A charming adventurer who knows they’re greater than others assume, striving to show their worth.`,
   description: [
-    'The Bold fights to live up to their self-image and earn others’ trust and confidence. Play the Bold if you want to build your reputation and leadership skills.',
-    'Self-doubting, boastful, clever, curious. The Bold is sure that they have it in them to be someone great—a great warrior, an exceptional artist, a master bender—even if they aren’t really there yet, even if others make sure that the Bold knows they aren’t there yet. They will be, someday. They just need to work up to it, okay? They’re working up to it!',
-    'The Bold is trying to prove themselves. They may present to the world a confident, capable face, may even boast about their excellence—but that’s nearly always a facade, an attempt to sell themselves on their own skills as much as to convince anyone else. But at the same time, the Bold isn’t all talk—they are committed to making the world better, and especially for their friends, their family, and the people they care about.',
+    `The Bold fights to live up to their self-image and earn others’ trust and confidence. Play the Bold if you want to build your reputation and leadership skills.`,
+    `Self-doubting, boastful, clever, curious. The Bold is sure that they have it in them to be someone great—a great warrior, an exceptional artist, a master bender—even if they aren’t really there yet, even if others make sure that the Bold knows they aren’t there yet. They will be, someday. They just need to work up to it, okay? They’re working up to it!`,
+    `The Bold is trying to prove themselves. They may present to the world a confident, capable face, may even boast about their excellence—but that’s nearly always a facade, an attempt to sell themselves on their own skills as much as to convince anyone else. But at the same time, the Bold isn’t all talk—they are committed to making the world better, and especially for their friends, their family, and the people they care about.`,
   ],
   principles: ['Loyalty', 'Confidence'],
   principlesDescription: [
-    'The Bold struggles between the principles of Loyalty and Confidence. Their Loyalty principle emphasizes how much they are committed to others, and in turn, how much they make themselves subordinate to others, putting the needs of their friends and companions far ahead of their own goals and feelings. A high Loyalty Bold cares more about others, how those others see the Bold, and what those others want or need than they care about their own needs.',
-    'Their Confidence principle emphasizes their belief in themselves, their own abilities, and their own status. A confident Bold takes action decisively, demands the respect due them, and makes their own decisions independently of others. A high Confidence Bold is likely to chart their own path—even when their friends might want them to choose a different way forward—seizing the day and taking risks that pay off in big ways!',
-    'The Bold tries to balance these two principles by finding ways to be confident without overriding or ignoring their commitments to others, by finding ways to be dutiful to those they care about without subordinating their own desires. The Bold’s Moment of Balance exemplifies this; they find a way to be absolutely amazing, entirely self-assured and capable, as they defend their friends and companions. They find their own way in the service of others, proving they can do much more than others expected while staying true to their friends’ needs.',
+    `The Bold struggles between the principles of Loyalty and Confidence. Their Loyalty principle emphasizes how much they are committed to others, and in turn, how much they make themselves subordinate to others, putting the needs of their friends and companions far ahead of their own goals and feelings. A high Loyalty Bold cares more about others, how those others see the Bold, and what those others want or need than they care about their own needs.`,
+    `Their Confidence principle emphasizes their belief in themselves, their own abilities, and their own status. A confident Bold takes action decisively, demands the respect due them, and makes their own decisions independently of others. A high Confidence Bold is likely to chart their own path—even when their friends might want them to choose a different way forward—seizing the day and taking risks that pay off in big ways!`,
+    `The Bold tries to balance these two principles by finding ways to be confident without overriding or ignoring their commitments to others, by finding ways to be dutiful to those they care about without subordinating their own desires. The Bold’s Moment of Balance exemplifies this; they find a way to be absolutely amazing, entirely self-assured and capable, as they defend their friends and companions. They find their own way in the service of others, proving they can do much more than others expected while staying true to their friends’ needs.`,
   ],
   stats: { creativity: 1, focus: 1, harmony: 0, passion: -1 },
   demeanorOptions: ['Impatient', 'Sensitive', 'Affable', 'Enthusiastic', 'Talkative', 'Impetuous'],
   moves: [
-    { name: 'Straight Shooter', category: 'Playbook', subcategory: 'The Bold', rollsWith: 'focus', details: 'When you tell an NPC the blunt, honest truth about what you really think of them and their plans, roll with Focus. On a hit, they’ll look upon your honesty favorably; they’ll answer a non-compromising question honestly and grant you a simple favor. On a 7–9, they also give you an honest assessment of how they see you; mark a condition. On a miss, you’re a bit too honest—they’re either furious or genuinely hurt.' },
-    { name: 'You Missed Something', category: 'Playbook', subcategory: 'The Bold', rollsWith: 'focus', details: 'When you evaluate a friendly NPC’s plan to get something done, roll with Focus. On a hit, the GM tells you how you can drastically improve the chances of success; get it done, and they’re sure to come through on top. On a 7–9, the problems inherent in the plan are fairly serious; the NPC will be resistant to making the necessary changes. On a miss, something about the plan throws you for a loop; the GM tells you what obvious danger the NPC is ignoring…or what they’re hiding about their intent.' },
-    { name: 'Here’s the Plan', category: 'Playbook', subcategory: 'The Bold', rollsWith: 'creativity', details: 'When you commit to a plan you’ve proposed to the group, roll with Creativity; take a -1 for each of your companions who isn’t on board. On a 10+, hold 2. On a 7–9, hold 1. You can spend your hold 1-for-1 while the plan is being carried out to overcome or evade an obstacle, create an advantage, or neutralize a danger; if any of your companions abandon you while the plan is underway, you must mark a condition. On a miss, hold 1, but your plan goes awry when you encounter surprising opposition.' },
-    { name: 'Best Friend', category: 'Playbook', subcategory: 'The Bold', rollsWith: 'creativity', details: 'Your best friend is small, fuzzy, and dependable. Unlike all your other relationships, this one is simple and true. Whenever your pal could help you push your luck, mark fatigue to roll with Creativity instead of Passion. If your pet ever gets hurt, mark a condition.' },
-    { name: 'Not Done Yet!', category: 'Playbook', subcategory: 'The Bold', rollsWith: null, details: 'Once per session, when you are taken out, shift your balance towards center to stay up for one more combat exchange. After that exchange ends, you become helpless, unconscious, or otherwise incapable of continuing on, and are taken out as normal.' },
+    {
+      name: 'Straight Shooter',
+      category: 'Playbook',
+      subcategory: 'The Bold',
+      rollsWith: 'focus',
+      details: `When you tell an NPC the blunt, honest truth about what you really think of them and their plans, roll with **FOCUS**.
+      \n- On a hit, they’ll look upon your honesty favorably. They’ll answer a non-compromising question honestly and grant you a simple favor.
+      \n- On a 7–9, they also give you an honest assessment of how they see you. mark a condition.
+      \n- On a miss, you’re a bit too honest — they’re either furious or genuinely hurt.
+      `
+    },
+    {
+      name: 'You Missed Something',
+      category: 'Playbook',
+      subcategory: 'The Bold',
+      rollsWith: 'focus',
+      details: `When you evaluate a friendly NPC’s plan to get something done, roll with **FOCUS**.
+      \n- On a hit, the GM tells you how you can drastically improve the chances of success. Get it done, and they’re sure to come through on top.
+      \n- On a 7–9, the problems inherent in the plan are fairly serious. The NPC will be resistant to making the necessary changes.
+      \n- On a miss, something about the plan throws you for a loop. The GM tells you what obvious danger the NPC is ignoring . . . or what they’re hiding about their intent.
+      `
+    },
+    {
+      name: 'Here’s the Plan',
+      category: 'Playbook',
+      subcategory: 'The Bold',
+      rollsWith: 'creativity',
+      details: `When you commit to a plan you’ve proposed to the group, roll with **CREATIVITY**. Take a -1 for each of your companions who isn’t on board.
+      \n- On a 10+, hold 2.
+      \n- On a 7–9, hold 1.
+      \n You can spend your hold 1-for-1 while the plan is being carried out to overcome or evade an obstacle, create an advantage, or neutralize a danger. If any of your companions abandon you while the plan is underway, you must mark a condition.
+      \n On a miss, hold 1, but your plan goes awry when you encounter surprising opposition.`
+    },
+    {
+      name: 'Best Friend',
+      category: 'Playbook',
+      subcategory: 'The Bold',
+      rollsWith: 'creativity',
+      details: `Your best friend is small, fuzzy, and dependable. Unlike all your other relationships, this one is simple and true. Whenever your pal could help you push your luck, mark fatigue to roll with Creativity instead of Passion. If your pet ever gets hurt, mark a condition.`
+    },
+    {
+      name: 'Not Done Yet!',
+      category: 'Playbook',
+      subcategory: 'The Bold',
+      rollsWith: null,
+      details: `Once per session, when you are taken out, shift your balance towards center to stay up for one more combat exchange. After that exchange ends, you become helpless, unconscious, or otherwise incapable of continuing on, and are taken out as normal.`
+    },
   ],
   movesAdvice: [
     'For Best Friend, remember to name and describe your animal companion! They should be small—Pabu and Momo, not Naga or Appa. Your pet can help you push your luck whenever it makes sense; as long as you’re willing to pay the cost, they’ll be pretty handy much of the time! Just remember, if they help you they’re likely endangering themselves and might get hurt.',
