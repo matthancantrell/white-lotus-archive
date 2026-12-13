@@ -30,15 +30,58 @@ export const icon: Playbook = {
   stats: { creativity: 0, focus: 1, harmony: 1, passion: -1 },
   demeanorOptions: ['Naive', 'Playful', 'Needy', 'Sad', 'Haughty', 'Grave'],
   moves: [
-    { name: 'Use Their Momentum', category: 'Playbook', subcategory: 'The Icon', rollsWith: 'focus', details: 'When you are engaged with a large or powerful foe, mark fatigue to advance and attack with Focus instead of Passion. If you do, you become Prepared and may also choose to use Retaliate as if it were an advance and attack technique.' },
-    { name: 'Bonzu Pippinpaddleopsicopolis… the Third', category: 'Playbook', subcategory: 'The Icon', rollsWith: null, details: 'When you trick an NPC by assuming a silly disguise or fake identity, mark Insecure to treat your roll as if it was a 12+. If Insecure is already marked, mark 2-fatigue instead.' },
-    { name: 'Concentration', category: 'Playbook', subcategory: 'The Icon', rollsWith: null, details: 'Take +1 Focus (max +3).' },
-    { name: 'Otter-Penguins, Unagi, and Hot Springs', category: 'Playbook', subcategory: 'The Icon', rollsWith: 'harmony', details: 'When you visit a new inhabited location you might know about, roll with Harmony. On a 7–9, ask 1. On a 10+, ask 2: What’s the best local pastime? What interesting locations are nearby? Who is the most famous person here? What special tradition is prized by locals? What’s the most interesting legend locals recount about this place? PCs who interact with one of the answers clear 1-fatigue or mark growth. On a miss, tell the GM what you expected to find; they will tell you how this place is different!' },
-    { name: 'Yip Yip!', category: 'Playbook', subcategory: 'The Icon', rollsWith: null, details: 'You have an animal companion large enough to ride. Name them and choose their species. When you fight beside your animal companion, mark 1-fatigue to become Favored for an exchange. When something hurts your animal companion, mark a condition. When you and your friends travel via your animal companion, everyone clears all fatigue.' },
+    {
+      name: 'Use Their Momentum',
+      category: 'Playbook',
+      subcategory: 'The Icon',
+      rollsWith: 'focus',
+      details: `When you are engaged with a large or powerful foe, mark fatigue to advance and attack with Focus instead of Passion. If you do, you become Prepared and may also choose to use Retaliate as if it were an advance and attack technique.`,
+    },
+    {
+      name: 'Bonzu Pippinpaddleopsicopolis… the Third',
+      category: 'Playbook',
+      subcategory: 'The Icon',
+      rollsWith: null,
+      details: `When you trick an NPC by assuming a silly disguise or fake identity, mark Insecure to treat your roll as if it was a 12+. If Insecure is already marked, mark 2-fatigue instead.`,
+    },
+    {
+      name: 'Concentration',
+      category: 'Playbook',
+      subcategory: 'The Icon',
+      rollsWith: null,
+      details: `Take +1 Focus (max +3).`,
+    },
+    {
+      name: 'Otter-Penguins, Unagi, and Hot Springs',
+      category: 'Playbook',
+      subcategory: 'The Icon',
+      rollsWith: 'harmony',
+      details: `When you visit a new inhabited location you might know about, roll with **HARMONY**.
+      \n On a 7–9, ask 1. On a 10+, ask 2. PCs who interact with one of the answers clear 1-fatigue or mark growth.
+      \n- What’s the best local pastime?
+      \n- What interesting locations are nearby?
+      \n- Who is the most famous person here?
+      \n- What special tradition is prized by locals?
+      \n- What’s the most interesting legend locals recount about this place?
+      \n On a miss, tell the GM what you expected to find; they will tell you how this place is different!
+      `,
+    },
+    {
+      name: 'Yip Yip!',
+      category: 'Playbook',
+      subcategory: 'The Icon',
+      rollsWith: null,
+      details: `You have an animal companion large enough to ride. Name them and choose their species:
+      \n Sky bison, polar bear-dog, eel-hound, cat-gator, elephant-mandrill, gemsbok-bull, shirshu, komodo-rhino, sabertooth moose-lion, flying boar, walrus-yak, flying fish-opotamus
+      \n- When you fight beside your animal companion, mark 1-fatigue to become **Favored** for an exchange
+      \n- When something hurts your animal companion, mark a condition
+      \n- When you and your friends travel via your animal companion, everyone clears all fatigue
+      `,
+    },
   ],
   movesAdvice: [
     'For Use Their Momentum, you become Prepared after you roll to advance and attack. You may use Retaliate as if it were an advance and attack technique the same exchange that you trigger this move.',
-    'For Otter-Penguins, Unagi, and Hot Springs, “a new inhabited location you might know about” is a place that you haven’t been to during the game yet, but your character might’ve heard about sometime in the past.',
+    'For Otter-Penguins, Unagi, and Hot Springs, “a new inhabited location you might know about” is a place that you haven’t been to during the game yet, but your character might’ve heard about sometime in the past. “PCs who interact with one of the answers clear 1-fatigue or mark growth” include all PCs, though you should tell them about the interesting features first. Furthermore, if you roll a 10+, any given PC can interact with each answer independently—so they can clear 1-fatigue once each for both answers, or clear 1-fatigue when interacting with one answer and mark growth when interacting with the other, or even mark growth once each for both answers. On a miss, what you recall or what you heard about the place is incorrect, and the GM reveals how.',
     'For Yip Yip!, you can choose an animal species not listed if you want. In order to travel via your animal companion, you have to journey for at least a few hours or overnight; riding them across a small village won’t clear any fatigue.',
   ],
   feature: {
@@ -87,7 +130,11 @@ export const icon: Playbook = {
       ],
     },
   ],
-  startingTechnique: { name: 'Wall of Perfection', approach: 'defend', details: 'Create a perfect wall of defense around yourself and any allies directly next to you; mark 1-fatigue to block a single attack towards the wall or keep an enemy at bay who tries to penetrate the wall.' },
+  startingTechnique: {
+    name: 'Wall of Perfection',
+    approach: 'defend',
+    details: `Create a perfect wall of defense around yourself and any allies directly next to you; mark 1-fatigue to block a single attack towards the wall or keep an enemy at bay who tries to penetrate the wall.`,
+  },
   growth: 'Did you accomplish a feat worthy of your burden and tradition?',
   growthDescription: 'The Icon’s growth question points them at building upon the foundation of their role in a similar way. What matters is if they did something worthy of their burden and tradition, whether or not it adhered to any of their prohibitions or responsibilities.',
   history: [

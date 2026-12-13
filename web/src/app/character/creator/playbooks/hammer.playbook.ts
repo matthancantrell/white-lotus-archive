@@ -30,18 +30,52 @@ export const hammer: Playbook = {
   stats: { creativity: 1, focus: -1, harmony: 0, passion: 1 },
   demeanorOptions: ['Playful', 'Blunt', 'Quiet', 'Loud', 'Excessive', 'Determined'],
   moves: [
-    { name: 'Fueled by Anger', category: 'Playbook', subcategory: 'The Hammer', rollsWith: null, details: 'Mark Angry to use an additional basic or mastered technique when you advance and attack, even on a miss. While Angry is marked, take +1 ongoing to intimidate others.' },
-    { name: 'Walls Can’t Hold Me', category: 'Playbook', subcategory: 'The Hammer', rollsWith: 'passion', details: 'When you rely on your skills and training to dangerously smash your way through walls or other obstacles, roll with Passion instead of Focus.' },
-    { name: 'Punch Where It Matters', category: 'Playbook', subcategory: 'The Hammer', rollsWith: null, details: 'When you assess a situation, you can always ask, “Who or what here is most vulnerable to me?”, even on a miss. Remember to take +1 ongoing to act in accordance with the answer.' },
-    { name: 'Comprehend Your Foe', category: 'Playbook', subcategory: 'The Hammer', rollsWith: 'creativity', details: 'When you defend and maneuver against a foe whose balance principle you know, you may mark fatigue to roll with Creativity instead of Focus.' },
-    { name: 'Stand and Fight!', category: 'Playbook', subcategory: 'The Hammer', rollsWith: 'passion', details: 'When you provoke an NPC opponent into attacking you, roll with Passion. On a hit, they’re coming at you specifically. On a 10+, you’re ready for them; clear a condition or become Prepared. On a miss, they take advantage of your provocation to strike a blow where you least expect it.' },
+    {
+      name: 'Fueled by Anger',
+      category: 'Playbook',
+      subcategory: 'The Hammer',
+      rollsWith: null,
+      details: `Mark Angry to use an additional basic or mastered technique when you advance and attack, even on a miss. While Angry is marked, take +1 ongoing to intimidate others.`,
+    },
+    {
+      name: 'Walls Can’t Hold Me',
+      category: 'Playbook',
+      subcategory: 'The Hammer',
+      rollsWith: 'passion',
+      details: `When you rely on your skills and training to dangerously smash your way through walls or other obstacles, roll with Passion instead of Focus.`,
+    },
+    {
+      name: 'Punch Where It Matters',
+      category: 'Playbook',
+      subcategory: 'The Hammer',
+      rollsWith: null,
+      details: `When you assess a situation, you can always ask, “Who or what here is most vulnerable to me?”, even on a miss. Remember to take +1 ongoing to act in accordance with the answer.`,
+    },
+    {
+      name: 'Comprehend Your Foe',
+      category: 'Playbook',
+      subcategory: 'The Hammer',
+      rollsWith: 'creativity',
+      details: `When you defend and maneuver against a foe whose balance principle you know, you may mark fatigue to roll with Creativity instead of Focus.`,
+    },
+    {
+      name: 'Stand and Fight!',
+      category: 'Playbook',
+      subcategory: 'The Hammer',
+      rollsWith: 'passion',
+      details: `When you provoke an NPC opponent into attacking you, roll with Passion.
+      \n On a hit, they’re coming at you specifically.
+      \n On a 10+, you’re ready for them; clear a condition or become Prepared.
+      \n On a miss, they take advantage of your provocation to strike a blow where you least expect it.
+      `,
+    },
   ],
   movesAdvice: [
     'For Fueled by Anger, remember that you can’t mark Angry if it’s already marked.',
-    'For Walls Can’t Hold Me, “dangerously smashing your way through walls or other obstacles” means the most likely additional consequence of your action is collateral damage to others, or unintended additional destruction to your environment.',
-    'For Punch Where It Matters, “Who here is most vulnerable to me?” doesn’t always have to refer specifically to combat — the GM might give you an answer pointing out other vulnerabilities, for example knowing their secret.',
+    'For Walls Can’t Hold Me, “dangerously smashing your way through walls or other obstacles” means that the most likely additional consequence of your action is collateral damage to others, or unintended additional destruction to your environment.',
+    'For Punch Where It Matters, “Who here is most vulnerable to me?” doesn’t always have to refer specifically to combat. The GM might give you an answer pointing out other vulnerabilities—for example, someone might be most vulnerable to you because you know their secret.',
     'For Comprehend Your Foe, you can name their balance principle in the moment, much like when you call them out; as long as you’re close enough, and the principle you name contains the same overarching idea as their principle, the move can trigger.',
-    'For Stand and Fight!, you can use the move to start a whole new fight, or between exchanges to try to get an opponent to pay attention to you first and foremost.',
+    'For Stand and Fight!, you can use the move to start a whole new fight, or you can use it between exchanges to try to get an opponent to pay attention to you, first and foremost. On a miss, the GM will tell you where they strike the blow, and how.',
   ],
   feature: {
     name: 'Bringing Them Down',
@@ -66,7 +100,11 @@ export const hammer: Playbook = {
       options: ['Capture them', 'Discredit them', 'Depose them', 'Restrain them', 'Expose them', 'Exile them'],
     },
   ],
-  startingTechnique: { name: 'Overpower', approach: 'attack', details: 'Throw a punch with all your weight behind it; mark 3-fatigue to inflict Stunned on an engaged foe.' },
+  startingTechnique: {
+    name: 'Overpower',
+    approach: 'attack',
+    details: `Throw a punch with all your weight behind it; mark 3-fatigue to inflict Stunned on an engaged foe.`,
+  },
   growth: 'Did you make progress towards your goal against your adversary?',
   growthDescription: 'The Hammer’s growth question drives them to always aim themselves at their adversary. “Make progress toward your goal” means they took some step to achieve their goal against their adversary, whether or not the end is in sight.',
   history: [

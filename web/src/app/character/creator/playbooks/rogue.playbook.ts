@@ -28,11 +28,41 @@ export const rogue: Playbook = {
   // PLACEHOLDER — suggested demeanors for The Rogue.
   demeanorOptions: ['PLACEHOLDER demeanor', 'PLACEHOLDER demeanor', 'PLACEHOLDER demeanor'],
   moves: [
-    { name: 'Casing the Joint', category: 'Playbook', subcategory: 'The Rogue', rollsWith: null, details: 'When you assess a situation, add these questions to the list.' },
-    { name: 'Is That the Best You Got?', category: 'Playbook', subcategory: 'The Rogue', rollsWith: 'passion', details: 'When you goad or provoke an NPC into foolhardy action, say what you want them to do and roll with Passion.' },
-    { name: 'Roguish Charm', category: 'Playbook', subcategory: 'The Rogue', rollsWith: 'creativity', details: 'When you plead with an NPC or guide and comfort someone by flattering them and empathizing with them, mark 1-fatigue to roll with Creativity instead of Harmony.' },
-    { name: 'Slippery Eel-Hound', category: 'Playbook', subcategory: 'The Rogue', rollsWith: null, details: 'When you defend and maneuver and choose to use Seize a Position to escape the scene, foes must mark an additional 2-fatigue to stop you, and you may bring any allies within reach when you retreat.' },
-    { name: 'You’re Not My Master!', category: 'Playbook', subcategory: 'The Rogue', rollsWith: null, details: 'When you resist an NPC shifting your balance, roll +2 instead of +0.' },
+    {
+      name: 'Casing the Joint',
+      category: 'Playbook',
+      subcategory: 'The Rogue',
+      rollsWith: null,
+      details: `When you assess a situation, add these questions to the list.`,
+    },
+    {
+      name: 'Is That the Best You Got?',
+      category: 'Playbook',
+      subcategory: 'The Rogue',
+      rollsWith: 'passion',
+      details: `When you goad or provoke an NPC into foolhardy action, say what you want them to do and roll with Passion.`,
+    },
+    {
+      name: 'Roguish Charm',
+      category: 'Playbook',
+      subcategory: 'The Rogue',
+      rollsWith: 'creativity',
+      details: `When you plead with an NPC or guide and comfort someone by flattering them and empathizing with them, mark 1-fatigue to roll with Creativity instead of Harmony.`,
+    },
+    {
+      name: 'Slippery Eel-Hound',
+      category: 'Playbook',
+      subcategory: 'The Rogue',
+      rollsWith: null,
+      details: `When you defend and maneuver and choose to use Seize a Position to escape the scene, foes must mark an additional 2-fatigue to stop you, and you may bring any allies within reach when you retreat.`,
+    },
+    {
+      name: 'You’re Not My Master!',
+      category: 'Playbook',
+      subcategory: 'The Rogue',
+      rollsWith: null,
+      details: `When you resist an NPC shifting your balance, roll +2 instead of +0.`,
+    },
   ],
   // PLACEHOLDER — guidance on choosing moves for The Rogue.
   movesAdvice: ['PLACEHOLDER moves advice for The Rogue.', 'PLACEHOLDER second paragraph of moves advice for The Rogue.'],
@@ -41,10 +71,27 @@ export const rogue: Playbook = {
   // tagged subcategory "Bad Habits" in the Core Book move list roll with
   // "Survival" and "Friendship" — an exact match to Rogue's real principles
   // above, strongly indicating this is Rogue's actual feature name.
-  feature: { name: 'Bad Habits', effect: [{ text: 'PLACEHOLDER — full feature description pending direct page access.' }] },
+  feature: {
+    name: 'Bad Habits',
+    effect: [
+      { text: 'PLACEHOLDER — full feature description pending direct page access.' },
+    ],
+  },
   featureMoves: [
-    { name: 'Indulge a bad habit on your own', category: 'Playbook Feature', subcategory: 'Bad Habits', rollsWith: 'Survival', details: 'When you indulge a bad habit on your own, shift your balance toward Survival, and roll with Survival.' },
-    { name: 'Indulge a bad habit with a friend', category: 'Playbook Feature', subcategory: 'Bad Habits', rollsWith: 'Friendship', details: 'When you indulge a bad habit with a friend, shift your balance toward Friendship, and roll with Friendship.' },
+    {
+      name: 'Indulge a bad habit on your own',
+      category: 'Playbook Feature',
+      subcategory: 'Bad Habits',
+      rollsWith: 'Survival',
+      details: `When you indulge a bad habit on your own, shift your balance toward Survival, and roll with Survival.`,
+    },
+    {
+      name: 'Indulge a bad habit with a friend',
+      category: 'Playbook Feature',
+      subcategory: 'Bad Habits',
+      rollsWith: 'Friendship',
+      details: `When you indulge a bad habit with a friend, shift your balance toward Friendship, and roll with Friendship.`,
+    },
   ],
   featureChoices: [],
   growth: 'Did you choose to rely on someone else today?',
@@ -63,6 +110,10 @@ export const rogue: Playbook = {
     '___ is the one companion you’re starting to trust despite yourself.',
     'You still haven’t told ___ what you’re really running from.',
   ],
-  startingTechnique: { name: 'Dirty Trick', approach: 'attack', details: 'Fight unfairly; a foe is Impaired and you slip out of their reach.' },
+  startingTechnique: {
+    name: 'Dirty Trick',
+    approach: 'attack',
+    details: `Fight unfairly; a foe is Impaired and you slip out of their reach.`,
+  },
   momentOfBalance: 'You let people in and it makes you stronger. Tell the GM how you save your companions by trusting them completely, and what that changes.',
 };

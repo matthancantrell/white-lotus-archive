@@ -120,7 +120,7 @@ export default function PlaybookInfoPanel({ playbook }: { playbook: Playbook }) 
             onError={(e) => { e.currentTarget.style.display = 'none'; }}
           />
         </div>
-        <div className="max-w-md mx-auto"><Paragraphs items={playbook.principlesDescription} /></div>
+        <div className="text-left"><Paragraphs items={playbook.principlesDescription} /></div>
       </div>
 
       <Section label="Starting stats" className="mb-5">

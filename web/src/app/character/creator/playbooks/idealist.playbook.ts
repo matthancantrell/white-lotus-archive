@@ -42,18 +42,60 @@ export const idealist: Playbook = {
   stats: { creativity: 0, focus: -1, harmony: 1, passion: 1 },
   demeanorOptions: ['Lonely', 'Compassionate', 'Joyful', 'Grieving', 'Earnest', 'Resolute'],
   moves: [
-    { name: 'The Strength of Your Heart', category: 'Playbook', subcategory: 'The Idealist', rollsWith: null, details: 'When you use Seize a Position, foes must mark 2-fatigue to block your movement.' },
-    { name: 'Whatever I Can', category: 'Playbook', subcategory: 'The Idealist', rollsWith: 'harmony', details: 'When you spend time talking to the locals about their problems, roll with Harmony. On a hit, you hear about the most significant and serious problem at hand; the GM will tell you who it affects and what is the cause. On a 10+, you can ask a follow up question about the problem or cause; you take +1 ongoing when you act on the answer. On a miss, you wind up creating a whole new problem with your questions and ideas.' },
-    { name: 'Your Rules Stink', category: 'Playbook', subcategory: 'The Idealist', rollsWith: 'passion', details: 'When you stand up to an adult by telling them their rules are stupid, roll with Passion. On a hit, they are surprised by your argument; they must shift their balance or offer you a way forward, past the rules. On a 10+, both. On a miss, your efforts to move them only reveal how strongly they believe in the system—mark a condition as their resistance leaves you reeling.' },
-    { name: 'It Doesn’t Belong to You!', category: 'Playbook', subcategory: 'The Idealist', rollsWith: 'harmony', details: 'When you secretly pocket something owned by someone undeserving, roll with Harmony. On a hit, you swipe something from them (your choice) without them noticing you took it. On a 7–9, the thing you took isn’t exactly what you thought it was; the GM will tell you how. On a miss, you grab the goods, but they notice—and pursue—as soon as you exit the scene.' },
-    { name: 'Can’t Knock Me Down', category: 'Playbook', subcategory: 'The Idealist', rollsWith: 'harmony', details: 'When you are engaged in combat with superior opposition and openly refuse to back down or flee, roll with Harmony for the rest of the battle whenever you defend and maneuver; you cannot choose to escape the scene by using Seize a Position for the rest of the fight.' },
+    {
+      name: 'The Strength of Your Heart',
+      category: 'Playbook',
+      subcategory: 'The Idealist',
+      rollsWith: null,
+      details: `When you use Seize a Position, foes must mark 2-fatigue to block your movement.`,
+    },
+    {
+      name: 'Whatever I Can',
+      category: 'Playbook',
+      subcategory: 'The Idealist',
+      rollsWith: 'harmony',
+      details: `When you spend time talking to the locals about their problems, roll with Harmony.
+      \n On a hit, you hear about the most significant and serious problem at hand; the GM will tell you who it affects and what is the cause.
+      \n On a 10+, you can ask a follow up question about the problem or cause; you take +1 ongoing when you act on the answer.
+      \n On a miss, you wind up creating a whole new problem with your questions and ideas.
+      `,
+    },
+    {
+      name: 'Your Rules Stink',
+      category: 'Playbook',
+      subcategory: 'The Idealist',
+      rollsWith: 'passion',
+      details: `When you stand up to an adult by telling them their rules are stupid, roll with Passion.
+      \n On a hit, they are surprised by your argument; they must shift their balance or offer you a way forward, past the rules.
+      \n On a 10+, both.
+      \n On a miss, your efforts to move them only reveal how strongly they believe in the system—mark a condition as their resistance leaves you reeling.
+      `,
+    },
+    {
+      name: 'It Doesn’t Belong to You!',
+      category: 'Playbook',
+      subcategory: 'The Idealist',
+      rollsWith: 'harmony',
+      details: `When you secretly pocket something owned by someone undeserving, roll with Harmony.
+      \n On a hit, you swipe something from them (your choice) without them noticing you took it.
+      \n On a 7–9, the thing you took isn’t exactly what you thought it was; the GM will tell you how.
+      \n On a miss, you grab the goods, but they notice—and pursue—as soon as you exit the scene.
+      `,
+    },
+    {
+      name: 'Can’t Knock Me Down',
+      category: 'Playbook',
+      subcategory: 'The Idealist',
+      rollsWith: 'harmony',
+      details: `When you are engaged in combat with superior opposition and openly refuse to back down or flee, roll with Harmony for the rest of the battle whenever you defend and maneuver; you cannot choose to escape the scene by using Seize a Position for the rest of the fight.`,
+    },
   ],
   movesAdvice: [
-    'For The Strength of Your Heart, foes must mark 1-fatigue beyond the normal amount to block your movement.',
-    'For Whatever I Can, you gain a better sense of the overall problem by talking to the locals who open up to you a bit — the problem you hear about genuinely is the most significant and serious problem, even if the people you’re talking to don’t quite frame it that way.',
-    'For Your Rules Stink, you do have to stand up to an adult, specifically, even if you too are a young adult. If they offer you a way forward, past the rules, they remove an obstacle in your path or otherwise retreat.',
-    'For It Doesn’t Belong to You!, be sure to ask for any interesting things around you when you think you’ve found a good target—someone undeserving of those things.',
-    'For Can’t Knock Me Down, you trigger the change when you make clear, to everyone watching, how you won’t back down in the face of this obviously superior opposition. Once triggered, you cannot choose to escape the scene by using Seize a Position — you’re in it until someone loses their balance or is taken out, or until your opposition flees.',
+    'For The Strength of Your Heart, foes must mark 1-fatigue beyond the normal amount to block your movement. Most of the time, that means they’ll mark 2-fatigue, but, for example, a foe who has an advanced technique that lets them block your movement at no fatigue cost has to mark 1-fatigue.',
+    'For Whatever I Can, you gain a better sense of the overall problem by talking to the locals who open up to you a bit. The problem you hear about genuinely is the most significant and serious problem, and you know it—even if the people you’re talking to don’t quite frame it that way.',
+    'For Your Rules Stink, you do have to stand up to an adult, specifically, even if you too are a young adult. You can’t call out a kid’s rules as stupid in the same way. If they offer you a way forward, past the rules, then they remove an obstacle in your path or otherwise retreat, giving you what you were after.',
+    'For It Doesn’t Belong to You!, be sure to ask for any interesting things around you when you think you’ve found a good target—someone undeserving of those things. You can always assess a situation to try to get some guidance, but there are almost always some baubles or interesting artifacts the GM can point out. In the worst case, on a hit, you swipe something, even if you aren’t paying close attention to what, and the GM can tell you exactly what you grabbed. Of course, on a 7–9, you grabbed something different from even what you might have intended.',
+    'For Can’t Knock Me Down, you trigger the change when you make clear, to everyone watching, how you won’t back down in the face of this obviously superior opposition. If the opposition is equal to you, but not superior, then you don’t trigger the effect. If you only internally decide not to back down, then you don’t trigger the effect. Once the effect is triggered, you cannot choose to escape the scene by using Seize a Position—you’re in it until someone loses their balance or is taken out, or until your opposition flees.',
   ],
   feature: {
     name: 'Never Turn My Back',
@@ -66,9 +108,13 @@ export const idealist: Playbook = {
   },
   featureMoves: [],
   featureChoices: [{ kind: 'select', key: 'ideals', label: 'Ideals', count: 3, options: IDEALS }],
-  startingTechnique: { name: 'Disorient', approach: 'attack', details: 'Pummel an engaged foe with quick blows; mark 1-fatigue to shift their balance away from center.' },
+  startingTechnique: {
+    name: 'Disorient',
+    approach: 'attack',
+    details: `Pummel an engaged foe with quick blows; mark 1-fatigue to shift their balance away from center.`,
+  },
   growth: 'Did you improve the lives of a community of average citizens or help an ordinary person with their problems?',
-  growthDescription: 'The Idealist’s growth question points them always toward helping people, wherever they go. Be it a whole community of average citizens or an ordinary person, the Idealist grows when they aid the innocent, the less powerful, or the needy.',
+  growthDescription: 'The Idealist’s growth question points them always toward helping people, wherever they go. Be it a whole community of average citizens or an ordinary person, the Idealist grows when they aid the innocent, the less powerful, or the needy. Their growth question won’t drive them to help the powerful or the mighty, of course.',
   history: [
     'What tragedy befell you at a young age?',
     'Who do you hold most responsible for the tragedy? Why?',

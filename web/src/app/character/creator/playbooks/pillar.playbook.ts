@@ -27,15 +27,50 @@ export const pillar: Playbook = {
   // PLACEHOLDER — suggested demeanors for The Pillar.
   demeanorOptions: ['PLACEHOLDER demeanor', 'PLACEHOLDER demeanor', 'PLACEHOLDER demeanor'],
   moves: [
-    { name: 'A Warrior’s Heart', category: 'Playbook', subcategory: 'The Pillar', rollsWith: null, details: 'When you live up to your principle while you have 3+ conditions marked, ignore your condition penalties.' },
-    { name: 'Fighting Like Dancing', category: 'Playbook', subcategory: 'The Pillar', rollsWith: 'harmony', details: 'When you advance and attack against a group of foes—or a foe who has previously defeated you—roll with Harmony instead of Passion.' },
-    { name: 'Out of Uniform', category: 'Playbook', subcategory: 'The Pillar', rollsWith: 'creativity', details: 'When you put on a disguised or physically altered persona to fool a community into thinking you’re two different people, roll with Creativity.' },
-    { name: 'Taking Care of Business', category: 'Playbook', subcategory: 'The Pillar', rollsWith: null, details: 'When you lose your balance in a battle, instead of choosing one of the normal options, you may instead sacrifice yourself for your companions.' },
-    { name: 'Understanding Mien', category: 'Playbook', subcategory: 'The Pillar', rollsWith: null, details: 'Take +1 to Harmony (max +3).' },
+    {
+      name: 'A Warrior’s Heart',
+      category: 'Playbook',
+      subcategory: 'The Pillar',
+      rollsWith: null,
+      details: `When you live up to your principle while you have 3+ conditions marked, ignore your condition penalties.`,
+    },
+    {
+      name: 'Fighting Like Dancing',
+      category: 'Playbook',
+      subcategory: 'The Pillar',
+      rollsWith: 'harmony',
+      details: `When you advance and attack against a group of foes—or a foe who has previously defeated you—roll with Harmony instead of Passion.`,
+    },
+    {
+      name: 'Out of Uniform',
+      category: 'Playbook',
+      subcategory: 'The Pillar',
+      rollsWith: 'creativity',
+      details: `When you put on a disguised or physically altered persona to fool a community into thinking you’re two different people, roll with Creativity.`,
+    },
+    {
+      name: 'Taking Care of Business',
+      category: 'Playbook',
+      subcategory: 'The Pillar',
+      rollsWith: null,
+      details: `When you lose your balance in a battle, instead of choosing one of the normal options, you may instead sacrifice yourself for your companions.`,
+    },
+    {
+      name: 'Understanding Mien',
+      category: 'Playbook',
+      subcategory: 'The Pillar',
+      rollsWith: null,
+      details: `Take +1 to Harmony (max +3).`,
+    },
   ],
   // PLACEHOLDER — guidance on choosing moves for The Pillar.
   movesAdvice: ['PLACEHOLDER moves advice for The Pillar.', 'PLACEHOLDER second paragraph of moves advice for The Pillar.'],
-  feature: { name: 'Command Presence', effect: [{ text: 'Allies who follow your called plan take +1 to the roll.' }] },
+  feature: {
+    name: 'Command Presence',
+    effect: [
+      { text: 'Allies who follow your called plan take +1 to the roll.' },
+    ],
+  },
   featureMoves: [],
   featureChoices: [],
   growth: 'Did you have to choose between leading and supporting today?',
@@ -54,6 +89,10 @@ export const pillar: Playbook = {
     '___ paid the price once for a plan of yours that fell apart.',
     'You rely on ___ more than you’d ever admit out loud.',
   ],
-  startingTechnique: { name: 'Coordinated Assault', approach: 'attack', details: 'Direct an ally’s attack; they take +1 and the foe is Impaired.' },
+  startingTechnique: {
+    name: 'Coordinated Assault',
+    approach: 'attack',
+    details: `Direct an ally’s attack; they take +1 and the foe is Impaired.`,
+  },
   momentOfBalance: 'The team moves as one under your guidance. Tell the GM how you lead your companions through a situation that should have broken them apart.',
 };

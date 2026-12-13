@@ -47,17 +47,51 @@ export const successor: Playbook = {
   stats: { creativity: 1, focus: 1, harmony: -1, passion: 0 },
   demeanorOptions: ['Perky', 'Intense', 'By-the-book', 'Casual', 'Arrogant', 'Oblivious'],
   moves: [
-    { name: 'Way of the Future', category: 'Playbook', subcategory: 'The Successor', rollsWith: null, details: 'Take +1 Creativity (max +3).' },
-    { name: 'Black Koala-Sheep', category: 'Playbook', subcategory: 'The Successor', rollsWith: 'creativity', details: 'When you behave in a way that shocks and unsettles people from one of your backgrounds, roll with Creativity to intimidate them or push your luck.' },
-    { name: 'A Life of Regret', category: 'Playbook', subcategory: 'The Successor', rollsWith: 'focus', details: 'When you guide and comfort an NPC by apologizing and honestly promising to make amends for the harm they have suffered, roll with Focus instead of Harmony. If they choose not to open up to you, you do not take +1 forward against them. If they choose to open up to you, take +1 ongoing to attempts to take action to make amends.' },
-    { name: 'Walk This Way', category: 'Playbook', subcategory: 'The Successor', rollsWith: 'creativity', details: 'When you make over, disguise, and/or coach your friends to fit in with a specific crowd appropriate to one of your backgrounds, roll with Creativity. On a 10+, the performance is flawless; you gain access to wherever you wanted to fit in while attracting little suspicion. On a 7–9, you fool nearly everyone; there’s only a single gatekeeper who asks any questions or stands in your way. On a miss, the only way to get the access you desired is for one of your friends to take on an uncomfortable, dangerous, or attention-grabbing role.' },
-    { name: 'Worldly Knowledge', category: 'Playbook', subcategory: 'The Successor', rollsWith: null, details: 'Your upbringing expanded your horizons, skillsets, and contacts. Choose another training and another background.' },
+    {
+      name: 'Way of the Future',
+      category: 'Playbook',
+      subcategory: 'The Successor',
+      rollsWith: null,
+      details: `Take +1 Creativity (max +3).`,
+    },
+    {
+      name: 'Black Koala-Sheep',
+      category: 'Playbook',
+      subcategory: 'The Successor',
+      rollsWith: 'creativity',
+      details: `When you behave in a way that shocks and unsettles people from one of your backgrounds, roll with Creativity to intimidate them or push your luck.`,
+    },
+    {
+      name: 'A Life of Regret',
+      category: 'Playbook',
+      subcategory: 'The Successor',
+      rollsWith: 'focus',
+      details: `When you guide and comfort an NPC by apologizing and honestly promising to make amends for the harm they have suffered, roll with Focus instead of Harmony. If they choose not to open up to you, you do not take +1 forward against them. If they choose to open up to you, take +1 ongoing to attempts to take action to make amends.`,
+    },
+    {
+      name: 'Walk This Way',
+      category: 'Playbook',
+      subcategory: 'The Successor',
+      rollsWith: 'creativity',
+      details: `When you make over, disguise, and/or coach your friends to fit in with a specific crowd appropriate to one of your backgrounds, roll with Creativity.
+      \n On a 10+, the performance is flawless; you gain access to wherever you wanted to fit in while attracting little suspicion.
+      \n On a 7–9, you fool nearly everyone; there’s only a single gatekeeper who asks any questions or stands in your way.
+      \n On a miss, the only way to get the access you desired is for one of your friends to take on an uncomfortable, dangerous, or attention-grabbing role.
+      `,
+    },
+    {
+      name: 'Worldly Knowledge',
+      category: 'Playbook',
+      subcategory: 'The Successor',
+      rollsWith: null,
+      details: `Your upbringing expanded your horizons, skillsets, and contacts. Choose another training and another background.`,
+    },
   ],
   movesAdvice: [
-    'For Black Koala-Sheep, the GM is the final arbiter of whether or not you behaved in a way that shocks or unsettles people from one of your backgrounds.',
+    'For Black Koala-Sheep, the GM is the final arbiter of whether or not you behaved in a way that shocks or unsettles people from one of your backgrounds. That said, you are familiar with your backgrounds, and can ask the GM what would be shocking if you’re ever unsure. In cases with some real uncertainty, you might rely on your skills and training for that insight.',
     'For A Life of Regret, you can apologize and honestly promise to make amends for harm that you did not personally inflict—especially if that harm was inflicted by your lineage.',
-    'For Walk This Way, the makeover or disguise is only useful to get your friends past suspicion or observation. Make sure you know your destination when you use this move.',
-    'For Worldly Knowledge, you cannot choose a second form of bending, but you can always choose Weapons or Technology, or your first form of bending.',
+    'For Walk This Way, the makeover or disguise is only useful to get your friends past suspicion or observation. Make sure you know your destination when you use this move. It’s not for simply passing indefinitely while in that environment, for example.',
+    'For Worldly Knowledge, you cannot choose a second form of bending, but you can always choose Weapons or Technology, or your first form of bending. If you take this move as an advancement, you should work with the GM to advance time a bit to give you the chance to actually acquire the relevant skills.',
   ],
   feature: {
     name: 'A Tainted Past',
@@ -69,8 +103,29 @@ export const successor: Playbook = {
   // Auto-granted by A Tainted Past above — both performed by the Successor,
   // tied to their lineage's stored resources.
   featureMoves: [
-    { name: 'Humble Yourself', category: 'Playbook Feature', subcategory: 'A Tainted Past', rollsWith: 'Tradition', details: 'When you politely and obediently humble yourself before a powerful member of your lineage, roll with your Tradition. On a hit, you earn some credit; hold 3-resources. On a 7–9, their resources don’t come without strings; you’ll need to promise to fulfill some other obligation of your lineage, or let them shift your balance. On a miss, they’re dissatisfied with your display; they’re cutting you off until you fulfill some task they set to you.' },
-    { name: 'Raid Your Lineage’s Resources', category: 'Playbook Feature', subcategory: 'A Tainted Past', rollsWith: 'Progress', details: 'When you raid your lineage’s resources without their consent or knowledge, mark a condition and roll with your Progress. On a hit, hold 1-resource. On a 7–9, choose 1. On a 10+, choose 2: you obtain an additional 1-resource; you nab your goodies quietly, your lineage is none the wiser; you steel yourself for what you’re doing, avoid marking a condition. On a miss, you’re caught red-handed by a powerful member of your lineage who saw you coming.' },
+    {
+      name: 'Humble Yourself',
+      category: 'Playbook Feature',
+      subcategory: 'A Tainted Past',
+      rollsWith: 'Tradition',
+      details: `When you politely and obediently humble yourself before a powerful member of your lineage, roll with your Tradition.
+      \n On a hit, you earn some credit; hold 3-resources.
+      \n On a 7–9, their resources don’t come without strings; you’ll need to promise to fulfill some other obligation of your lineage, or let them shift your balance.
+      \n On a miss, they’re dissatisfied with your display; they’re cutting you off until you fulfill some task they set to you.
+      `,
+    },
+    {
+      name: 'Raid Your Lineage’s Resources',
+      category: 'Playbook Feature',
+      subcategory: 'A Tainted Past',
+      rollsWith: 'Progress',
+      details: `When you raid your lineage’s resources without their consent or knowledge, mark a condition and roll with your Progress.
+      \n On a hit, hold 1-resource.
+      \n On a 7–9, choose 1.
+      \n On a 10+, choose 2: you obtain an additional 1-resource; you nab your goodies quietly, your lineage is none the wiser; you steel yourself for what you’re doing, avoid marking a condition.
+      \n On a miss, you’re caught red-handed by a powerful member of your lineage who saw you coming.
+      `,
+    },
   ],
   // Verified against Demiplane Nexus's Roll20 character sheet wizard — Domains
   // and Secondary Domain are both closed catalogs drawing from the identical
@@ -102,9 +157,13 @@ export const successor: Playbook = {
       options: ['Obscure or forbidden knowledge', 'Introductions and connections', 'Servants or muscle', 'High technology', 'Cold hard cash', 'Spiritual artifacts or tomes'],
     },
   ],
-  startingTechnique: { name: 'Break', approach: 'evade', details: 'Target a foe’s vulnerable equipment; render it useless or broken—possibly inflicting or overcoming a fictionally appropriate status.' },
+  startingTechnique: {
+    name: 'Break',
+    approach: 'evade',
+    details: `Target a foe’s vulnerable equipment; render it useless or broken—possibly inflicting or overcoming a fictionally appropriate status.`,
+  },
   growth: 'Did you learn something meaningful or important about your lineage, its members, or its effects on the world and others?',
-  growthDescription: 'The Successor’s growth question is all about coming to learn more, discover more, and better understand their own lineage. Because the Successor’s lineage should be well-known throughout the scope of your game, it shouldn’t be hard to find out something about them nearly anywhere the Successor goes.',
+  growthDescription: 'The Successor’s growth question is all about coming to learn more, discover more, and better understand their own lineage. They can grow by learning direct secrets or by learning about the lineage’s effects on the world. Because the Successor’s lineage should be well-known throughout the scope of your game, it shouldn’t be hard to find out something about them nearly anywhere the Successor goes.',
   history: [
     'Who is the current head of your lineage? How do you love and frustrate each other?',
     'What close member of your lineage wants to revolutionize it?',

@@ -116,6 +116,30 @@ export const universal: Technique[] = [
     details: `Leap at an enemy and strike them with all your might. Mark 1-fatigue to inflict 2-fatigue on an engaged foe, and if they are already Impaired, inflict a condition of your choice instead.`
   },
   {
+    name: 'Pressure',
+    training: ['Universal'],
+    approach: 'attack',
+    rare: false,
+    legendary: false,
+    details: `Impress or intimidate a foe. Choose an approach—your foe cannot choose to use that approach in the next exchange.`
+  },
+  {
+    name: 'Protect',
+    training: ['Universal'],
+    approach: 'defend',
+    rare: false,
+    legendary: false,
+    details: `Protect an ally within reach. Mark 1-fatigue to intercept and stop an attack made against them in this exchange; if no attack is made against them in this exchange, you both become **Inspired**.`
+  },
+  {
+    name: 'Rapid Assessment',
+    training: ['Universal'],
+    approach: 'evade',
+    rare: false,
+    legendary: false,
+    details: `Quickly take in your situation far faster than normal. Ask one question about the situation at hand. Become **Prepared** to act on the answer, and you may call out your plan to an ally to make them **Prepared** as well.`
+  },
+  {
     name: 'Ready',
     training: ['Universal'],
     approach: 'defend',

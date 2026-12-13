@@ -30,17 +30,59 @@ export const guardian: Playbook = {
   stats: { creativity: -1, focus: 1, harmony: 0, passion: 1 },
   demeanorOptions: ['Harsh', 'Serious', 'Polite', 'Quiet', 'Suspicious', 'Cautious'],
   moves: [
-    { name: 'Suspicious Mind', category: 'Playbook', subcategory: 'The Guardian', rollsWith: 'focus', details: 'When you watch a person carefully to figure them out, roll with Focus. On a 7–9, hold 1. On a 10+, hold 2. Spend your hold, 1-for-1, to ask their player questions while you observe or interact with them; they must answer honestly: Are you telling the truth? What are you truly feeling? What do you really want right now? What are you worried about? What are you about to do?' },
-    { name: 'Badge of Authority', category: 'Playbook', subcategory: 'The Guardian', rollsWith: 'passion', details: 'You have some badge or symbol of authority from your background, something that makes you someone to be listened to, if not well-liked or entirely respected. When you give an NPC an order based on that authority and their recognition of it, roll with Passion. On a hit, they do what you say. On a 7–9, they choose 1: they do it, but in lackluster fashion; they say they need something first to be able to do it; they do it, but they’re going to talk to your superiors. On a miss, the authority of your badge doesn’t sway them; they do as they please and you take -1 forward against them.' },
-    { name: 'Catch a Liar', category: 'Playbook', subcategory: 'The Guardian', rollsWith: null, details: 'When you are suspicious of someone, write their name here. You cannot write another until you have made them admit their guilt and misdeeds in front of an audience, or until you no longer seek to uncover their secrets. When you expose that person’s lies or wrong-doing, clear all your fatigue and up to two conditions. When you try to intimidate them into admitting their real crimes by using actual evidence, you can eliminate one additional option from the list on any hit before they choose.' },
-    { name: 'Furrowed Brow', category: 'Playbook', subcategory: 'The Guardian', rollsWith: null, details: 'Take +1 Focus (max +3).' },
-    { name: 'Martyr Complex', category: 'Playbook', subcategory: 'The Guardian', rollsWith: null, details: 'When you have a total of 8 between conditions marked, highest principle, and fatigue marked, take +1 ongoing to all moves.' },
+    {
+      name: 'Suspicious Mind',
+      category: 'Playbook',
+      subcategory: 'The Guardian',
+      rollsWith: 'focus',
+      details: `When you watch a person carefully to figure them out, roll with Focus.
+      \n On a 7–9, hold 1.
+      \n On a 10+, hold 2. Spend your hold, 1-for-1, to ask their player questions while you observe or interact with them; they must answer honestly: Are you telling the truth? What are you truly feeling? What do you really want right now? What are you worried about? What are you about to do?
+      `,
+    },
+    {
+      name: 'Badge of Authority',
+      category: 'Playbook',
+      subcategory: 'The Guardian',
+      rollsWith: 'passion',
+      details: `You have some badge or symbol of authority from your background, something that makes you someone to be listened to, if not well-liked or entirely respected. When you give an NPC an order based on that authority and their recognition of it, roll with Passion.
+      \n On a hit, they do what you say.
+      \n On a 7–9, they choose 1: they do it, but in lackluster fashion; they say they need something first to be able to do it; they do it, but they’re going to talk to your superiors.
+      \n On a miss, the authority of your badge doesn’t sway them; they do as they please and you take -1 forward against them.
+      `,
+    },
+    {
+      name: 'Catch a Liar',
+      category: 'Playbook',
+      subcategory: 'The Guardian',
+      rollsWith: null,
+      details: `When you are suspicious of someone, write their name here: __________
+      \n You cannot write another until you have made them admit their guilt and misdeeds in front of an audience, or until you no longer seek to uncover their secrets.
+      \n When they admit their guilt and misdeeds in front of an audience, clear their name from this move. When you no longer seek to uncover their secrets, you may mark a condition to clear their name from this move.
+      \n When you expose that person’s lies or wrong-doing, clear all your fatigue and up to two conditions. When you try to intimidate them into admitting their real crimes by using actual evidence, you can eliminate one additional option from the list on any hit before they choose.
+      `,
+    },
+    {
+      name: 'Furrowed Brow',
+      category: 'Playbook',
+      subcategory: 'The Guardian',
+      rollsWith: null,
+      details: `Take +1 Focus (max +3).`,
+    },
+    {
+      name: 'Martyr Complex',
+      category: 'Playbook',
+      subcategory: 'The Guardian',
+      rollsWith: null,
+      details: `When you have a total of 8 between conditions marked, highest principle, and fatigue marked, take +1 ongoing to all moves.`,
+    },
   ],
   movesAdvice: [
-    'For Suspicious Mind, you get hold, which you can spend to ask questions from the list throughout your interaction or observation — but once you stop talking to them or watching them, for example if the scene changes, you lose your remaining unspent hold.',
-    'For Badge of Authority, make sure to pick what your badge is physically and who recognizes it — you can only trigger this move if they recognize your authority; someone who doesn’t care about your criminal blue rose won’t listen to your orders! On a 7–9, they still follow your command on all options, but it always comes with a complication.',
-    'For Catch a Liar, if the line is blank, you can always write in a name as soon as you decide you’re suspicious of them. “Exposing that person’s lies or wrong-doing” means providing evidence to a third party — it doesn’t guarantee they’ll admit their guilt, which is where intimidating them with real evidence can come in handy.',
-    'For Martyr Complex, remember you take a +1 ongoing to everything — but you must have a total of eight between your highest principle, marked conditions, and marked fatigue. To really take advantage of this move, you’ve got to live on the edge of catastrophe!',
+    'For Suspicious Mind, you get hold, which you can spend to ask questions from the list throughout your interaction or observation—but once you stop talking to them or watching them, for example if the scene changes, you lose your remaining unspent hold.',
+    'For Badge of Authority, make sure to pick what your badge is physically and who recognizes it. It doesn’t have to be a law officer’s badge at all—it could be a beautiful blue rose, symbol of your criminal organization, or it could be a ring made of pure garnet, symbol of your military squad. Either way, it has to be one thing—you can’t have your general look or demeanor represent your authority. In all cases, you can only trigger this move if they recognize your authority; someone who doesn’t care about your criminal blue rose won’t listen to your orders!',
+    'On a 7–9, remember that they still follow your command on all options, but it always comes with a complication, be it that they need a prerequisite fulfilled first, they’re going to check-in with your superiors, or they’re going to do a poor job of it.',
+    'For Catch a Liar, if the line is blank, you can always write in a name as soon as you decide you’re suspicious of them. Once you have a name there, though, you can only erase it and write a new name if they admit their guilt or misdeeds, or if you mark a condition and give up your pursuit of their secrets. “Exposing that person’s lies or wrong-doing” means that you’re providing evidence to a third party—but it doesn’t guarantee that the person you’re suspicious of will admit their guilt. That’s where intimidating them with real evidence can come in handy.',
+    'For Martyr Complex, remember that you take a +1 ongoing to everything—but you must have a total of eight between your highest principle, marked conditions, and marked fatigue. To really take advantage of this move, you’ve got to live on the edge of catastrophe!',
   ],
   feature: {
     name: 'Protector’s Burden',
@@ -53,7 +95,11 @@ export const guardian: Playbook = {
   },
   featureMoves: [],
   featureChoices: [{ kind: 'freeform', key: 'ward', label: 'Ward', count: 1, prompt: 'Name your ward (choose a PC to start).' }],
-  startingTechnique: { name: 'Divert', approach: 'defend', details: 'Step into the way of blows intended for allies; when any ally within reach suffers a blow this exchange, you can suffer it for them. If you also use Retaliate this exchange, deal an additional 1-fatigue each time.' },
+  startingTechnique: {
+    name: 'Divert',
+    approach: 'defend',
+    details: `Step into the way of blows intended for allies; when any ally within reach suffers a blow this exchange, you can suffer it for them. If you also use Retaliate this exchange, deal an additional 1-fatigue each time.`,
+  },
   growth: 'Did you pursue a desire or goal of your own, outside of protecting others?',
   growthDescription: 'The Guardian’s growth question is about edging toward a place of self-development, self-awareness—not just self-reliance, but a belief that takes the Guardian past only protecting people and toward making decisions for themselves.',
   history: [

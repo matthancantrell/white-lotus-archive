@@ -34,6 +34,19 @@ export const balance: Move[] = [
     `
   },
   {
+    name: 'Resist Shifting Your Balance',
+    category: 'Balance',
+    subcategory: null,
+    rollsWith: null,
+    details: `When you resist an NPC shifting your balance, roll. On a hit, you maintain your current balance in spite of their words or deeds.
+    \n On a 10+, choose two. On a 7–9, choose one.
+    \n- Clear a condition or mark growth by immediately acting to prove them wrong
+    \n- Shift your balance towards the opposite principle
+    \n- Learn what their principle is (if they have one); if you already know, take +1 forward against them
+    \n On a miss, they know just what to say to throw you off balance. Mark a condition, and the GM shifts your balance twice.
+    `
+  },
+  {
     name: 'Lose Your Balance',
     category: 'Balance',
     subcategory: null,
