@@ -235,7 +235,7 @@ export const universal: Technique[] = [
     approach: 'defend',
     rare: false,
     legendary: false,
-    details: `Work with an ally against the same foe; choose an engaged foe and an ally—double any fatigue, conditions, or balance shifts that ally inflicts upon that foe.`
+    details: `Work with an ally against the same foe. Choose an engaged foe and an ally — double any fatigue, conditions, or balance shifts that ally inflicts upon that foe.`
   },
   {
     name: 'Take Cover',
@@ -251,7 +251,7 @@ export const universal: Technique[] = [
     approach: 'evade',
     rare: false,
     legendary: false,
-    details: `Mark 1-fatigue to challenge an engaged foe’s balance.`
+    details: `Mark 1-fatigue to challenge an engaged foe’s balance. Ask what their principle is; they must answer honestly. If you already know their principle, instead shift their balance away from center by questioning or challenging their beliefs or perspective.`
   },
   {
     name: 'Wall of Perfection',
@@ -259,6 +259,6 @@ export const universal: Technique[] = [
     approach: 'defend',
     rare: false,
     legendary: false,
-    details: `Create a perfect wall of defense around yourself and any allies directly next to you.`
+    details: `Create a perfect wall of defense around yourself and any allies directly next to you; mark 1-fatigue to block a single attack towards the wall or keep an enemy at bay who tries to penetrate the wall.`
  }
 ];
