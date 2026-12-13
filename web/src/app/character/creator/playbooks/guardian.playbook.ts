@@ -17,15 +17,15 @@ export const guardian: Playbook = {
   name: 'The Guardian',
   tagline: 'A protector and defender, devoted to others…perhaps to their own detriment; they have adopted one of their companions as their ward.',
   description: [
-    'The Guardian defends someone close to them, steadfast and watchful. Play the Guardian if you want to be the first to see danger coming and the last line of defense.',
-    'Tough, cynical, protective, devoted. The Guardian is a protector of one other person—their ward—utterly determined to keep them safe and sound against all threats and dangers. Whether or not that person wants protection is not always as important to the Guardian as it should be!',
-    'The Guardian knows how dangerous the world can be and is determined to keep someone else safe from that danger. It’s an altruistic impulse and a selfish one at the same time—they want to help someone, protect them…but that desire comes from feeling no one else is trustworthy except the Guardian.',
+    `The Guardian defends someone close to them, steadfast and watchful. Play the Guardian if you want to be the first to see danger coming and the last line of defense.`,
+    `Tough, cynical, protective, devoted. The Guardian is a protector of one other person—their ward—utterly determined to keep them safe and sound against all threats and dangers. Whether or not that person wants protection is not always as important to the Guardian as it should be!`,
+    `The Guardian knows how dangerous the world can be and is determined to keep someone else safe from that danger. It’s an altruistic impulse and a selfish one at the same time—they want to help someone, protect them…but that desire comes from feeling no one else is trustworthy except the Guardian.`,
   ],
   principles: ['Self-Reliance', 'Trust'],
   principlesDescription: [
-    'The Guardian’s struggle is between the principles of Self-Reliance and Trust. Their Self-Reliance principle is all about a mistrust of others and the world. The Guardian knows they can handle problems on their own…but they have a hard time trusting other people to handle themselves. It’s not just about the Guardian’s own confidence; it’s about their difficulty letting others help or handle things on their own. A Self-Reliant Guardian is very capable and confident, but also likely cynical, doubting others and liable to handle any problem by themselves.',
-    'Their Trust principle is about putting faith in others, letting them handle problems without the Guardian’s presence or aid. As Trust goes up, the Guardian comes to believe in a greater and stronger connection to others, their companions especially, and comes to rely on them. A Trusting Guardian knows their companions have their back, but might trust to the point of complacency, missing important details or warning signs that a more Self-Reliant Guardian would pick up on.',
-    'The Guardian tries to balance these two principles by finding a place where they are acting, working to keep the people they care about safe, but also trusting those people to live their own lives and keep themselves safe most of the time. The Guardian’s Moment of Balance exemplifies this; they act to defeat some dangerous villain or threat, putting their own life on the line and relying on themselves, but putting enough trust into others that they don’t need to hold back.',
+    `The Guardian’s struggle is between the principles of Self-Reliance and Trust. Their Self-Reliance principle is all about a mistrust of others and the world. The Guardian knows they can handle problems on their own…but they have a hard time trusting other people to handle themselves. It’s not just about the Guardian’s own confidence; it’s about their difficulty letting others help or handle things on their own. A Self-Reliant Guardian is very capable and confident, but also likely cynical, doubting others and liable to handle any problem by themselves.`,
+    `Their Trust principle is about putting faith in others, letting them handle problems without the Guardian’s presence or aid. As Trust goes up, the Guardian comes to believe in a greater and stronger connection to others, their companions especially, and comes to rely on them. A Trusting Guardian knows their companions have their back, but might trust to the point of complacency, missing important details or warning signs that a more Self-Reliant Guardian would pick up on.`,
+    `The Guardian tries to balance these two principles by finding a place where they are acting, working to keep the people they care about safe, but also trusting those people to live their own lives and keep themselves safe most of the time. The Guardian’s Moment of Balance exemplifies this; they act to defeat some dangerous villain or threat, putting their own life on the line and relying on themselves, but putting enough trust into others that they don’t need to hold back.`,
   ],
   stats: { creativity: -1, focus: 1, harmony: 0, passion: 1 },
   demeanorOptions: ['Harsh', 'Serious', 'Polite', 'Quiet', 'Suspicious', 'Cautious'],
@@ -35,9 +35,14 @@ export const guardian: Playbook = {
       category: 'Playbook',
       subcategory: 'The Guardian',
       rollsWith: 'focus',
-      details: `When you watch a person carefully to figure them out, roll with Focus.
+      details: `When you watch a person carefully to figure them out, roll with **FOCUS**.
       \n On a 7–9, hold 1.
-      \n On a 10+, hold 2. Spend your hold, 1-for-1, to ask their player questions while you observe or interact with them; they must answer honestly: Are you telling the truth? What are you truly feeling? What do you really want right now? What are you worried about? What are you about to do?
+      \n On a 10+, hold 2. Spend your hold, 1-for-1, to ask their player questions while you observe or interact with them. They must answer honestly:
+      \n- Are you telling the truth?
+      \n- What are you truly feeling?
+      \n- What do you really want right now?
+      \n- What are you worried about?
+      \n- What are you about to do?
       `,
     },
     {
@@ -45,9 +50,12 @@ export const guardian: Playbook = {
       category: 'Playbook',
       subcategory: 'The Guardian',
       rollsWith: 'passion',
-      details: `You have some badge or symbol of authority from your background, something that makes you someone to be listened to, if not well-liked or entirely respected. When you give an NPC an order based on that authority and their recognition of it, roll with Passion.
+      details: `You have some badge or symbol of authority from your background, something that makes you someone to be listened to, if not well-liked or entirely respected. When you give an NPC an order based on that authority and their recognition of it, roll with **PASSION**.
       \n On a hit, they do what you say.
-      \n On a 7–9, they choose 1: they do it, but in lackluster fashion; they say they need something first to be able to do it; they do it, but they’re going to talk to your superiors.
+      \n On a 7–9, they choose 1:
+      \n- They do it, but in lackluster fashion
+      \n- They say they need something first to be able to do it
+      \n- They do it, but they’re going to talk to your superiors
       \n On a miss, the authority of your badge doesn’t sway them; they do as they please and you take -1 forward against them.
       `,
     },

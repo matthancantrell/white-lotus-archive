@@ -47,16 +47,16 @@ export const idealist: Playbook = {
       category: 'Playbook',
       subcategory: 'The Idealist',
       rollsWith: null,
-      details: `When you use Seize a Position, foes must mark 2-fatigue to block your movement.`,
+      details: `When you use *Seize a Position*, foes must mark 2-fatigue to block your movement.`,
     },
     {
       name: 'Whatever I Can',
       category: 'Playbook',
       subcategory: 'The Idealist',
       rollsWith: 'harmony',
-      details: `When you spend time talking to the locals about their problems, roll with Harmony.
-      \n On a hit, you hear about the most significant and serious problem at hand; the GM will tell you who it affects and what is the cause.
-      \n On a 10+, you can ask a follow up question about the problem or cause; you take +1 ongoing when you act on the answer.
+      details: `When you spend time talking to the locals about their problems, roll with **HARMONY**.
+      \n On a hit, you hear about the most significant and serious problem at hand. The GM will tell you who it affects and what is the cause.
+      \n On a 10+, you can ask a follow up question about the problem or cause. You take +1 ongoing when you act on the answer.
       \n On a miss, you wind up creating a whole new problem with your questions and ideas.
       `,
     },
@@ -65,7 +65,7 @@ export const idealist: Playbook = {
       category: 'Playbook',
       subcategory: 'The Idealist',
       rollsWith: 'passion',
-      details: `When you stand up to an adult by telling them their rules are stupid, roll with Passion.
+      details: `When you stand up to an adult by telling them their rules are stupid, roll with **PASSION**.
       \n On a hit, they are surprised by your argument; they must shift their balance or offer you a way forward, past the rules.
       \n On a 10+, both.
       \n On a miss, your efforts to move them only reveal how strongly they believe in the system—mark a condition as their resistance leaves you reeling.
@@ -76,7 +76,7 @@ export const idealist: Playbook = {
       category: 'Playbook',
       subcategory: 'The Idealist',
       rollsWith: 'harmony',
-      details: `When you secretly pocket something owned by someone undeserving, roll with Harmony.
+      details: `When you secretly pocket something owned by someone undeserving, roll with **HARMONY**.
       \n On a hit, you swipe something from them (your choice) without them noticing you took it.
       \n On a 7–9, the thing you took isn’t exactly what you thought it was; the GM will tell you how.
       \n On a miss, you grab the goods, but they notice—and pursue—as soon as you exit the scene.
@@ -87,7 +87,8 @@ export const idealist: Playbook = {
       category: 'Playbook',
       subcategory: 'The Idealist',
       rollsWith: 'harmony',
-      details: `When you are engaged in combat with superior opposition and openly refuse to back down or flee, roll with Harmony for the rest of the battle whenever you defend and maneuver; you cannot choose to escape the scene by using Seize a Position for the rest of the fight.`,
+      details: `When you are engaged in combat with superior opposition and openly refuse to back down or flee, roll with **HARMONY** for the rest of the battle whenever you *defend and maneuver*.
+      \nYou cannot choose to escape the scene by using *Seize a Position* for the rest of the fight.`,
     },
   ],
   movesAdvice: [

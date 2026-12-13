@@ -11,7 +11,7 @@ export const firebending: Technique[] = [
     approach: 'evade',
     rare: false,
     legendary: false,
-    details: `Unleash your emotions into the flames around you.`,
+    details: `Unleash your emotions into the flames around you. Mark 1-fatigue to hold 1 for each condition you have marked. Spend your hold 1-for-1 in the next exchange to pay the costs of techniques as if it was fatigue, to inflict **Doomed** on a foe you target with firebending, or to use Seize a Position—no matter what approach you used—in addition to your other techniques.`,
   },
   {
     name: 'Breath of Fire',
@@ -83,7 +83,7 @@ export const firebending: Technique[] = [
     approach: 'attack',
     rare: true,
     legendary: false,
-    details: `Spin skyward on jets of flame as you lash out with your legs.`,
+    details: `Spin skyward on jets of flame as you lash out with your legs. Mark 1-fatigue to target two individual foes or one group with this attack. Individual foes must each mark 2-fatigue or one condition, their choice; the group must mark 4-fatigue or two conditions, their choice.`,
   },
   {
     name: 'Wall of Fiery Breath',
@@ -91,7 +91,7 @@ export const firebending: Technique[] = [
     approach: 'defend',
     rare: false,
     legendary: false,
-    details: `Breathe a gout of flame that keeps foes back as you maneuver away from them.`,
+    details: `Breathe a gout of flame that keeps foes back as you maneuver away from them. Mark one condition and move to a new position. Foes must keep their distance and become disengaged, or push through the flame and suffer 4-fatigue.`,
   },
   {
     name: 'Arc Lightning',
@@ -99,7 +99,7 @@ export const firebending: Technique[] = [
     approach: 'evade',
     rare: true,
     legendary: false,
-    details: `Channel lightning through your body against a closely engaged foe.`,
+    details: `Channel lightning through your body against a closely engaged foe. Mark 1-fatigue to inflict a condition on an engaged foe who used an advance and attack technique against you this exchange; if they already have two conditions marked, they are also **Stunned**.`,
   },
   {
     name: 'Lightning Blast',
@@ -107,7 +107,7 @@ export const firebending: Technique[] = [
     approach: 'attack',
     rare: true,
     legendary: false,
-    details: `Hurl a bolt of lightning at a target.`,
+    details: `Hurl a bolt of lightning at a target. Mark up to 3-fatigue. For each fatigue you mark, your target must mark 2-fatigue.`,
   },
   {
     name: 'Explosive Blast',
@@ -115,6 +115,6 @@ export const firebending: Technique[] = [
     approach: 'attack',
     rare: true,
     legendary: false,
-    details: `Fire a sparking, spitting beam of focused energy that explodes when it reaches its target.`,
+    details: `Fire a sparking, spitting beam of focused energy that explodes when it reaches its target. Your target must either dive for cover or take the blow. If they dive for cover, they mark 2-fatigue and become **Impaired**; if they are already **Impaired**, they cannot dive for cover. If they take the blow, they mark 4-fatigue`,
   },
 ];

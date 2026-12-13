@@ -34,15 +34,15 @@ export const successor: Playbook = {
   name: 'The Successor',
   tagline: 'The inheritor of a massively powerful legacy, known all over, with its own dark history.',
   description: [
-    'The Successor comes from a powerful, tarnished lineage. Play the Successor if you want to struggle against your lineage as it threatens to draw you in.',
-    'Prestigious, redemptive, pigeonholed, rebellious. The Successor comes from a powerful family, group, order, or lineage—they’re the inheritor of real power, in one way or another, and everyone in the group believes the Successor belongs to it. But the lineage of the Successor is mired in corruption, or tragedy, or dark rumors. It’s not an unequivocally noble inheritance; it’s characterized by a tradition of destructive or cruel decisions and practices.',
-    'The Successor is a bit like the Icon; this identity has been foisted upon them. But unlike the Icon, this isn’t some specific, honored role that the Successor faces; it has the weight of an entire legacy with its own enemies, allies, responsibilities, and benefits. Getting out from under that name, its weight, and its borne assumptions is quite the challenge for the Successor.',
+    `The Successor comes from a powerful, tarnished lineage. Play the Successor if you want to struggle against your lineage as it threatens to draw you in.`,
+    `Prestigious, redemptive, pigeonholed, rebellious. The Successor comes from a powerful family, group, order, or lineage—they’re the inheritor of real power, in one way or another, and everyone in the group believes the Successor belongs to it. But the lineage of the Successor is mired in corruption, or tragedy, or dark rumors. It’s not an unequivocally noble inheritance; it’s characterized by a tradition of destructive or cruel decisions and practices.`,
+    `The Successor is a bit like the Icon; this identity has been foisted upon them. But unlike the Icon, this isn’t some specific, honored role that the Successor faces; it has the weight of an entire legacy with its own enemies, allies, responsibilities, and benefits. Getting out from under that name, its weight, and its borne assumptions is quite the challenge for the Successor.`,
   ],
   principles: ['Tradition', 'Progress'],
   principlesDescription: [
-    'The Successor’s split between their desire to uphold the greatness of their lineage and their desire to forge their own path is represented in their two principles. The Successor’s principle of Tradition represents their commitment to the lineage, both its heritage and its practices and power. A Successor with a high Tradition cares about their lineage and seeks to uphold it. A high Tradition Successor may not be happy with the darker elements of their lineage, but they aren’t out-of-hand opposed and disgusted. Instead, they see the value and power of the lineage and the way it has done things and seek to respect and honor their forebears.',
-    'The Successor’s Progress principle, on the other hand, represents their desire to find new ways, different from the ways of their lineage. They don’t have to be outright disrespectful or disdainful of their lineage, but they certainly aren’t deeply rigid about it or refraining from making changes on the grounds that “this is how it’s always been done.” A Successor with high Progress very often wants to make amends for the worst excesses of their lineage but might also be looking for other non-traditional changes to their lineage.',
-    'The Successor finds a way to combine these two paths in their Moment of Balance. When they use their Moment of Balance, they both appreciate and value their lineage and everything it has given them, while also finding a new and better way to actually apply that power. They innovate while drawing on their lineage’s resources to solve an unsolvable problem.',
+    `The Successor’s split between their desire to uphold the greatness of their lineage and their desire to forge their own path is represented in their two principles. The Successor’s principle of Tradition represents their commitment to the lineage, both its heritage and its practices and power. A Successor with a high Tradition cares about their lineage and seeks to uphold it. A high Tradition Successor may not be happy with the darker elements of their lineage, but they aren’t out-of-hand opposed and disgusted. Instead, they see the value and power of the lineage and the way it has done things and seek to respect and honor their forebears.`,
+    `The Successor’s Progress principle, on the other hand, represents their desire to find new ways, different from the ways of their lineage. They don’t have to be outright disrespectful or disdainful of their lineage, but they certainly aren’t deeply rigid about it or refraining from making changes on the grounds that “this is how it’s always been done.” A Successor with high Progress very often wants to make amends for the worst excesses of their lineage but might also be looking for other non-traditional changes to their lineage.`,
+    `The Successor finds a way to combine these two paths in their Moment of Balance. When they use their Moment of Balance, they both appreciate and value their lineage and everything it has given them, while also finding a new and better way to actually apply that power. They innovate while drawing on their lineage’s resources to solve an unsolvable problem.`,
   ],
   stats: { creativity: 1, focus: 1, harmony: -1, passion: 0 },
   demeanorOptions: ['Perky', 'Intense', 'By-the-book', 'Casual', 'Arrogant', 'Oblivious'],
@@ -52,30 +52,32 @@ export const successor: Playbook = {
       category: 'Playbook',
       subcategory: 'The Successor',
       rollsWith: null,
-      details: `Take +1 Creativity (max +3).`,
+      details: `Take +1 **CREATIVITY** (max +3).`,
     },
     {
       name: 'Black Koala-Sheep',
       category: 'Playbook',
       subcategory: 'The Successor',
       rollsWith: 'creativity',
-      details: `When you behave in a way that shocks and unsettles people from one of your backgrounds, roll with Creativity to intimidate them or push your luck.`,
+      details: `When you behave in a way that shocks and unsettles people from one of your backgrounds, roll with **CREATIVITY** to *intimidate* them or *push your luck*.`,
     },
     {
       name: 'A Life of Regret',
       category: 'Playbook',
       subcategory: 'The Successor',
       rollsWith: 'focus',
-      details: `When you guide and comfort an NPC by apologizing and honestly promising to make amends for the harm they have suffered, roll with Focus instead of Harmony. If they choose not to open up to you, you do not take +1 forward against them. If they choose to open up to you, take +1 ongoing to attempts to take action to make amends.`,
+      details: `When you guide and comfort an NPC by apologizing and honestly promising to make amends for the harm they have suffered, roll with **FOCUS** instead of **HARMONY**.
+      \nIf they choose not to open up to you, you do not take +1 forward against them.
+      \nIf they choose to open up to you, take +1 ongoing to attempts to take action to make amends.`,
     },
     {
       name: 'Walk This Way',
       category: 'Playbook',
       subcategory: 'The Successor',
       rollsWith: 'creativity',
-      details: `When you make over, disguise, and/or coach your friends to fit in with a specific crowd appropriate to one of your backgrounds, roll with Creativity.
-      \n On a 10+, the performance is flawless; you gain access to wherever you wanted to fit in while attracting little suspicion.
-      \n On a 7–9, you fool nearly everyone; there’s only a single gatekeeper who asks any questions or stands in your way.
+      details: `When you make over, disguise, and/or coach your friends to fit in with a specific crowd appropriate to one of your backgrounds, roll with **CREATIVITY**.
+      \n On a 10+, the performance is flawless. You gain access to wherever you wanted to fit in while attracting little suspicion.
+      \n On a 7–9, you fool nearly everyone. There’s only a single gatekeeper who asks any questions or stands in your way.
       \n On a miss, the only way to get the access you desired is for one of your friends to take on an uncomfortable, dangerous, or attention-grabbing role.
       `,
     },

@@ -35,14 +35,16 @@ export const icon: Playbook = {
       category: 'Playbook',
       subcategory: 'The Icon',
       rollsWith: 'focus',
-      details: `When you are engaged with a large or powerful foe, mark fatigue to advance and attack with Focus instead of Passion. If you do, you become Prepared and may also choose to use Retaliate as if it were an advance and attack technique.`,
+      details: `When you are engaged with a large or powerful foe, mark fatigue to *advance and attack* with **FOCUS** instead of **PASSION**.
+      \nIf you do, you become *Prepared* and may also choose to use *Retaliate* as if it were an *advance and attack* technique.`,
     },
     {
       name: 'Bonzu Pippinpaddleopsicopolis… the Third',
       category: 'Playbook',
       subcategory: 'The Icon',
       rollsWith: null,
-      details: `When you trick an NPC by assuming a silly disguise or fake identity, mark Insecure to treat your roll as if it was a 12+. If Insecure is already marked, mark 2-fatigue instead.`,
+      details: `When you *trick an NPC* by assuming a silly disguise or fake identity, mark *Insecure* to treat your roll as if it was a 12+.
+      \nIf *Insecure* is already marked, mark 2-fatigue instead.`,
     },
     {
       name: 'Concentration',
@@ -63,7 +65,7 @@ export const icon: Playbook = {
       \n- Who is the most famous person here?
       \n- What special tradition is prized by locals?
       \n- What’s the most interesting legend locals recount about this place?
-      \n On a miss, tell the GM what you expected to find; they will tell you how this place is different!
+      \n On a miss, tell the GM what you expected to find. They will tell you how this place is different!
       `,
     },
     {
@@ -73,9 +75,9 @@ export const icon: Playbook = {
       rollsWith: null,
       details: `You have an animal companion large enough to ride. Name them and choose their species:
       \n Sky bison, polar bear-dog, eel-hound, cat-gator, elephant-mandrill, gemsbok-bull, shirshu, komodo-rhino, sabertooth moose-lion, flying boar, walrus-yak, flying fish-opotamus
-      \n- When you fight beside your animal companion, mark 1-fatigue to become **Favored** for an exchange
-      \n- When something hurts your animal companion, mark a condition
-      \n- When you and your friends travel via your animal companion, everyone clears all fatigue
+      \n- When you fight beside your animal companion, mark 1-fatigue to become *Favored* for an exchange.
+      \n- When something hurts your animal companion, mark a condition.
+      \n- When you and your friends travel via your animal companion, everyone clears all fatigue.
       `,
     },
   ],

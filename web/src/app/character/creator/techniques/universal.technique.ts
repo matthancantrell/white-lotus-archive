@@ -74,20 +74,20 @@ export const universal: Technique[] = [
     details: `Rely on your fast movement to help keep you out of the worst of harm’s way. Mark 1-fatigue to clear one condition and become **Favored**.`
   },
   {
-    name: 'Forceful Blow', // NEED TO GET TEXT FROM BOOK
+    name: 'Forceful Blow',
     training: ['Universal'],
     approach: 'attack',
     rare: false,
     legendary: false,
-    details: 'Swing at an enemy with all your might, sending them flying.'
+    details: `Swing at an enemy with all your might, sending them flying. Mark 1-fatigue and inflict 2-fatigue or one condition on your target (your choice). Then push them to a new position of your choice unless they mark 2-fatigue.`
   },
   {
-    name: 'Furious Assault', // NEED TO GET TEXT FROM BOOK
+    name: 'Furious Assault',
     training: ['Universal'],
     approach: 'attack',
     rare: true,
     legendary: false,
-    details: 'Become Impaired due to your overwhelming passion, shift your balance away from center, and inflict conditions equal to your Passion on an enemy; NPCs instead inflict conditions equal to their current balance.'
+    details: `Make an unbalanced, impassioned strike. Become **Impaired** due to your overwhelming passion, shift your balance away from center, and inflict conditions equal to your Passion on an enemy; NPCs instead inflict conditions equal to their current balance. You may only remove **Impaired** when your balance is at your center.`
   },
   {
     name: 'Overpower',
@@ -108,12 +108,12 @@ export const universal: Technique[] = [
     `
   },
   {
-    name: 'Pounce', // NEED TO GET TEXT FROM BOOK
+    name: 'Pounce',
     training: ['Universal'],
     approach: 'attack',
     rare: true,
     legendary: false,
-    details: `Leap at an enemy and strike them with all your might. Mark 1-fatigue to inflict 2-fatigue on an engaged foe, and if they are already Impaired, inflict a condition of your choice instead.`
+    details: `Press the advantage against an enemy who is off-balance. Mark 1-fatigue to inflict **Impaired** on a foe, or inflict **Stunned** on an **Impaired** foe, or inflict 5-fatigue on a **Stunned** foe.`
   },
   {
     name: 'Pressure',
@@ -156,12 +156,12 @@ export const universal: Technique[] = [
     details: `Steel yourself for their blows. Each time a foe inflicts fatigue, a condition, or shifts your balance in this exchange, inflict 1-fatigue on that foe.`
   },
   {
-    name: 'Seek Vulnerabilities', // NEED TO GET TEXT FROM BOOK
+    name: 'Seek Vulnerabilities',
     training: ['Universal'],
     approach: 'evade',
     rare: false,
     legendary: false,
-    details: `Examine your foe for weak points.`
+    details: `Examine your foe for weak points. The next time you inflict a condition or fatigue on them, you may also shift their balance. If you know what their principle is, then you may mark 1-fatigue to shift their balance a second time.`
   },
   {
     name: 'Seize a Position',
@@ -172,17 +172,17 @@ export const universal: Technique[] = [
     details: `Move to a new location. You can do the following:
     \n- Engage/disengage with a foe
     \n- Overcome a negative status or danger
-    \n- Establish an advantageous position
+    \n- Establish an advantageous positionx
     \n- Escape the scene
     \nAny foe engaged with you can mark 1-fatigue to block this technique.`
   },
   {
-    name: 'Sense Environment', // NEED TO GET TEXT FROM BOOK
+    name: 'Sense Environment',
     training: ['Universal'],
     approach: 'evade',
     rare: false,
     legendary: false,
-    details: `Look for opportunities to usefully reshape your environment.`
+    details: `Look for opportunities to usefully reshape your environment. The next time you advance and attack or defend and maneuver, you may use Smash or Ready, as appropriate, in addition to any other techniques you use, even on a miss. When you use Smash or Ready this way, do not mark fatigue.`
   },
   {
     name: 'Slide Around The Blow',

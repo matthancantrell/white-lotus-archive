@@ -3,12 +3,6 @@ import iconImg from './../../../../assets/playbooks/foundling.jpg';
 import backgroundImg from '../../../../assets/playbooks/background/avatarlegends-bg.jpg';
 import bannerImg from '../../../../assets/playbooks/banner/foundling.jpg';
 
-const WISDOMQUESTIONS = [
-  "Is your Unity greater than zero?",
-  "Have you studied this technique before?",
-  "Has someone used this technique against you in real battle?"
-];
-
 const BONDS = [
   "They accept you and cease hostility / antagonism.",
   "They grow to like you (if they already accept you). They agree to help you with a problem.",
@@ -46,7 +40,8 @@ export const foundling: Playbook = {
       category: 'Playbook',
       subcategory: 'The Foundling',
       rollsWith: null,
-      details: `You flow and adapt, formless and shapeless. During an exhange, after you roll the stance move, you can mark 1-fatigue to select a basic technique from a different approach than the one youu chose. (You must still pay all other costs of that technique.)`,
+      details: `You flow and adapt, formless and shapeless.
+      \nDuring an exhange, after you roll the stance move, you can mark 1-fatigue to select a basic technique from a different approach than the one you chose. (You must still pay all other costs of that technique.)`,
     },
     {
       name: 'Building Bridges',
@@ -63,21 +58,26 @@ export const foundling: Playbook = {
       category: 'Playbook',
       subcategory: 'The Foundling',
       rollsWith: 'harmony',
-      details: `You are good at reading people's intentions and gestures in the heat of battle. When you 'defend and manuever' against a foe whose principle you know, mark fatigue to roll with Harmony instead of Focus.`,
+      details: `You are good at reading people's intentions and gestures in the heat of battle.
+      \nWhen you *defend and manuever* against a foe whose principle you know, mark fatigue to roll with **HARMONY** instead of **FOCUS**.`,
     },
     {
       name: 'Trusty Talisman',
       category: 'Playbook',
       subcategory: 'The Foundling',
       rollsWith: 'harmony',
-      details: `You have a specific item which you believe is crucial to your training and abilities. You can roll with Harmony instead of Focus when you use the item to 'rely on your skills and training'. If you miss, the item is damaged and needs repairs. If the item is damaged again before repaired, it is destroyed. You are impaired without it until someone helps you overcome the loss. Choose a new move to replace this one when you finally move on.`,
+      details: `You have a specific item which you believe is crucial to your training and abilities.
+      \nYou can roll with **HARMONY** instead of **FOCUS** when you use the item to *rely on your skills and training*.
+      \nIf you miss, the item is damaged and needs repairs. If the item is damaged again before repaired, it is destroyed. You are *impaired* without it until someone helps you overcome the loss.
+      \nChoose a new move to replace this one when you finally move on.`,
     },
     {
       name: 'Things in Common',
       category: 'Playbook',
       subcategory: 'The Foundling',
       rollsWith: null,
-      details: `When you 'guide and comfort' someone who shares a training or a background with you by talking about what you have in common, on a hit, you become Inspired. If they embrace your guidance and comfort, they become Inspired as well.`,
+      details: `When you *guide and comfort* someone who shares a training or a background with you by talking about what you have in common.
+      \nOn a hit, you become *Inspired*. If they embrace your guidance and comfort, they become *Inspired* as well.`,
     },
   ],
   movesAdvice: [
@@ -89,9 +89,30 @@ export const foundling: Playbook = {
   feature: {
     name: 'Double Heritage',
     effect: [
-      { text: "You are a child of two cultures. At character creation, choose two trainings and two backgrounds that represent your two heritages. You also start play with two mastered techniques instead of just one." },
-      { heading: "Wisdom From Many Places", text: "You can study with a master to learn techniques from any training and adapt them to your own. When you start learning a technique from a training you don't have with a willing teacher, roll. Take +1 for each time you answer yes to the questions below. On a hit, you learn the technique and shift your balance towards Unity. On a 7-9, learning was trying. Mark a condition and write its name by the technique. You cannot use the technique if you have that condition marked. When this technique is mastered, erase the condition's name. On a miss, you struggle to incorporate the lesson and must find a new master.", list: WISDOMQUESTIONS },
-      { heading: "Cultural Bonds", text: "When you try to connect to an NPC with a shared culture, roll with Heritage. On hit, they see you. Shift your balance towards Heritage. On a 7-9, choose one from below. On 10+, choose two. On miss, you mix up your heritages in a terrible way, making the NPC mock you or get offended. Mark a condition and shift your balance away from Heritage.", list: BONDS }
+      { text: `You are a child of two cultures. At character creation, choose two trainings and two backgrounds that represent your two heritages. You also start play with two mastered techniques instead of just one.` },
+      {
+        heading: "Wisdom From Many Places",
+        text: `You can study with a master to learn techniques from any training and adapt them to your own. When you start learning a technique from a training you don't have with a willing teacher, roll.
+        \nTake +1 for each time you answer yes to the questions below:
+        \n - Is your Unity greater than zero?
+        \n - Have you studied this technique before?
+        \n - Has someone used this technique against you in real battle?
+        \nOn a hit, you learn the technique and shift your balance towards Unity.
+        \nOn a 7-9, learning was trying. Mark a condition and write its name by the technique. You cannot use the technique if you have that condition marked. When this technique is mastered, erase the condition's name.
+        \nOn a miss, you struggle to incorporate the lesson and must find a new master.`
+      },
+      { 
+        heading: "Cultural Bonds",
+        text: `When you try to connect to an NPC with a shared culture, roll with **HERITAGE**.
+        \nOn hit, they see you. Shift your balance towards **HERITAGE**.
+        \nOn a 7-9, choose one from below. On 10+, choose two.
+        \n - They accept you and cease hostility / antagonism.
+        \n - They grow to like you (if they already accept you). They agree to help you with a problem.
+        \n - They reveal their background. You learn their principle.
+        \n - They offer solace. You clear a condition.
+        \n - They reveal a vulnerability. You become *Prepared* to deal with them.
+        \nOn miss, you mix up your heritages in a terrible way, making the NPC mock you or get offended. Mark a condition and shift your balance away from **HERITAGE**.`
+      }
     ],
   },
   featureMoves: [],
@@ -99,7 +120,9 @@ export const foundling: Playbook = {
   startingTechnique: { 
     name: 'Feel The Flow', 
     approach: 'evade', 
-    details: "You take pause to feel the flow of battle and study the way your opposition fights. You become 'Favored'. If they share a training with you, learn their principle. If you know their principle, clear 1-fatigue (even if they do not share the same training)." 
+    details: `You take pause to feel the flow of battle and study the way your opposition fights. You become *Favored*. 
+    \nIf they share a training with you, learn their principle.
+    \nIf you know their principle, clear 1-fatigue (even if they do not share the same training).`
   },
   growth: 'Did you resolve an issue or conflict relying on something other than your trainings?',
   growthDescription: "The Foundling's growth question is all about exploring more of the world beyond the two trainings that divide them. The Foundling may be deeply defined by those trainings, but that means they need to round themselves out as a full person by learning other ways of solving problems or dealing with the world.",

@@ -35,37 +35,39 @@ export const hammer: Playbook = {
       category: 'Playbook',
       subcategory: 'The Hammer',
       rollsWith: null,
-      details: `Mark Angry to use an additional basic or mastered technique when you advance and attack, even on a miss. While Angry is marked, take +1 ongoing to intimidate others.`,
+      details: `Mark *Angry* to use an additional basic or mastered technique when you *advance and attack*, even on a miss.
+      \nWhile *Angry* is marked, take +1 ongoing to intimidate others.`,
     },
     {
       name: 'Walls Can’t Hold Me',
       category: 'Playbook',
       subcategory: 'The Hammer',
       rollsWith: 'passion',
-      details: `When you rely on your skills and training to dangerously smash your way through walls or other obstacles, roll with Passion instead of Focus.`,
+      details: `When you *rely on your skills and training* to dangerously smash your way through walls or other obstacles, roll with **PASSION** instead of **FOCUS**.`,
     },
     {
       name: 'Punch Where It Matters',
       category: 'Playbook',
       subcategory: 'The Hammer',
       rollsWith: null,
-      details: `When you assess a situation, you can always ask, “Who or what here is most vulnerable to me?”, even on a miss. Remember to take +1 ongoing to act in accordance with the answer.`,
+      details: `When you *assess a situation*, you can always ask, “Who or what here is most vulnerable to me?”, even on a miss.
+      \nRemember to take +1 ongoing to act in accordance with the answer.`,
     },
     {
       name: 'Comprehend Your Foe',
       category: 'Playbook',
       subcategory: 'The Hammer',
       rollsWith: 'creativity',
-      details: `When you defend and maneuver against a foe whose balance principle you know, you may mark fatigue to roll with Creativity instead of Focus.`,
+      details: `When you *defend and maneuver* against a foe whose balance principle you know, you may mark fatigue to roll with **CREATIVITY** instead of **FOCUS**.`,
     },
     {
       name: 'Stand and Fight!',
       category: 'Playbook',
       subcategory: 'The Hammer',
       rollsWith: 'passion',
-      details: `When you provoke an NPC opponent into attacking you, roll with Passion.
+      details: `When you provoke an NPC opponent into attacking you, roll with **PASSION**.
       \n On a hit, they’re coming at you specifically.
-      \n On a 10+, you’re ready for them; clear a condition or become Prepared.
+      \n On a 10+, you’re ready for them. Clear a condition or become *Prepared*.
       \n On a miss, they take advantage of your provocation to strike a blow where you least expect it.
       `,
     },
@@ -80,10 +82,26 @@ export const hammer: Playbook = {
   feature: {
     name: 'Bringing Them Down',
     effect: [
-      { text: 'You always have an adversary, one who represents the things you’re trying to smash through—tyranny, inequality, war; larger and more dangerous concepts that, to you at least, this one person embodies. Name your adversary, and choose a goal you have for them: capture them, discredit them, depose them, restrain them, expose them, or exile them.' },
-      { text: 'Take -1 ongoing to plead with, trick, or guide and comfort your adversary.' },
-      { text: 'You can change your adversary any time you mark a condition, or at the end of each session. When you do, choose an appropriate goal, and the GM shifts your balance twice to match your new adversary and your new goal. When you successfully accomplish your goal and defeat your adversary, take a growth advancement and choose a new adversary.' },
-      { text: 'When you enter into a fight against your adversary, clear all fatigue and become Inspired. When you select any combat approach against your adversary, mark fatigue to roll with conditions marked instead of your normal stat.' },
+      {
+        text: `You always have an adversary, one who represents the things you’re trying to smash through—tyranny, inequality, war. Larger and more dangerous concepts that, to you at least, this one person embodies.
+        \nName your adversary, and choose a goal you have for them:
+        \n - Capture them
+        \n - Discredit them
+        \n - Depose them
+        \n - Restrain them
+        \n - Expose them
+        \n - Exile them.`
+      },
+      { text: `Take -1 ongoing to *plead* with, *trick*, or *guide and comfort* your adversary.` },
+      {
+        text: `You can change your adversary any time you mark a condition, or at the end of each session.
+        \nWhen you do, choose an appropriate goal, and the GM shifts your balance twice to match your new adversary and your new goal.
+        \nWhen you successfully accomplish your goal and defeat your adversary, take a growth advancement and choose a new adversary.`
+      },
+      { 
+        text: `When you enter into a fight against your adversary, clear all fatigue and become *Inspired*.
+        \nWhen you select any combat approach against your adversary, mark fatigue to roll with conditions marked instead of your normal stat.`
+      },
     ],
   },
   featureMoves: [],

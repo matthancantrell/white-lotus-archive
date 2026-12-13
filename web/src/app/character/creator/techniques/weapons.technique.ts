@@ -25,7 +25,7 @@ export const weapons: Technique[] = [
     approach: 'attack',
     rare: true,
     legendary: false,
-    details: `Pinpoint weapon or hand strikes to block a foe’s chi.`,
+    details: `Pinpoint weapon or hand strikes to block a foe’s chi. Mark 1-fatigue to block a foe’s chi with your strikes, inflicting a condition and rendering a limb useless (and blocking bending with that limb). An enemy with one fewer useful limb chooses 1 fewer technique to use each exchange. Limbs become usable again when combat ends or three exchanges pass.`,
   },
   {
     name: 'Counterstrike',
@@ -33,7 +33,7 @@ export const weapons: Technique[] = [
     approach: 'defend',
     rare: false,
     legendary: false,
-    details: `Using impeccable timing, read your foe’s movement and lash out with blinding speed.`,
+    details: `Using impeccable timing, read your foe’s movement and lash out with blinding speed. Execute a Strike as if you had marked 1-fatigue against an engaged foe who chose advance and attack as their approach. You cannot use this technique if you have any negative statuses.`,
   },
   {
     name: 'Disarm',
@@ -49,7 +49,7 @@ export const weapons: Technique[] = [
     approach: 'evade',
     rare: false,
     legendary: false,
-    details: `Trick your foes into overextending themselves against you.`,
+    details: `Trick your foes into overextending themselves against you. If you were targeted by any attacks this exchange, you may mark 1-fatigue to immediately inflict a condition on each of your attackers.`,
   },
   {
     name: 'Parry',
@@ -65,7 +65,7 @@ export const weapons: Technique[] = [
     approach: 'attack',
     rare: true,
     legendary: false,
-    details: `Fire arrows with perfect accuracy to pin a foe in place.`,
+    details: `Fire arrows with perfect accuracy to pin a foe in place. Mark 1-fatigue to inflict **Impaired** on a target, or 3-fatigue to inflict **Impaired** and **Trapped**.`,
   },
   {
     name: 'Pinpoint Thrust',
@@ -89,7 +89,7 @@ export const weapons: Technique[] = [
     approach: 'defend',
     rare: false,
     legendary: false,
-    details: `Move to an advantageous position above your foe.`,
+    details: `Move to an advantageous position above your foe. Mark 1-fatigue, become **Favored**, and ignore all fatigue, conditions, and negative statuses inflicted on you by attacks they make against you this exchange.`,
   },
   {
     name: 'Turn the Tables',
@@ -97,6 +97,6 @@ export const weapons: Technique[] = [
     approach: 'attack',
     rare: true,
     legendary: false,
-    details: `Make careful strikes to undermine your foe’s advantageous position.`,
+    details: `Make careful strikes to undermine your foe’s advantageous position. Mark 1-fatigue to knock your foe from their position to a new, disadvantageous location, inflicting 1-fatigue. If your foe was **Favored** or **Prepared** at the start of the exchange, you do not mark fatigue, you inflict an additional 1-fatigue, and they lose all appropriate positive statuses. These costs and consequences cannot be canceled or avoided by another technique.`,
   },
 ];
